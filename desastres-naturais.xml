@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 28 Nov 2026 15:43:23 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 17:41:19 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Desastres naturais causam R$ 686,8 milhões em prejuízos em novembro]]></title>
+    <link>https://vitorianews.com.br/desastres-naturais-causam-r-6868-milhoes-em-prejuizos-em-novembro</link>
+    <guid isPermaLink="true">https://vitorianews.com.br/desastres-naturais-causam-r-6868-milhoes-em-prejuizos-em-novembro</guid>
+    <description><![CDATA[<div><img src="https://vitorianews.com.br/storage/noticias-grande/news_6b0ab4f6b36d1.webp" style="width: 100%;" /><div>Sul e Sudeste foram as regiões mais atingidas até o dia 25, e o Paraná concentrou cerca de um terço das perdas registradas no país</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://vitorianews.com.br/storage/noticias-grande/news_6b0ab4f6b36d1.webp" style="width: 100%;" /><div>Sul e Sudeste foram as regiões mais atingidas até o dia 25, e o Paraná concentrou cerca de um terço das perdas registradas no país</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Vitória News]]></dc:creator>
+    <pubDate>Sat, 28 Nov 2026 17:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://vitorianews.com.br/storage/noticias-grande/news_6b0ab4f6b36d1.webp" />
+  </item>
   <item>
     <title><![CDATA[Apenas uma em cada 4 cidades brasileiras tem plano de ação para desastres naturais, diz IBGE]]></title>
     <link>https://g1.globo.com/jornal-nacional/noticia/2026/11/25/apenas-uma-em-cada-4-cidades-brasileiras-tem-plano-de-acao-para-desastres-naturais-diz-ibge.ghtml</link>
@@ -45,16 +55,6 @@
     <dc:creator><![CDATA[Tudo ok Notícias]]></dc:creator>
     <pubDate>Sun, 22 Nov 2026 11:40:08 +0000</pubDate>
     <media:content medium="image" url="https://tudooknoticias.com.br/wp-content/uploads/2026/11/gaucha-4.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[El Niño: desastres atingem 1.351 municípios e afetam 10,2 milhões de brasileiros]]></title>
-    <link>https://www.agenciacidades.com.br/reportagens/2026/11/14/el-nino-desastres-atingem-1351-municipios-e-afetam-102-milhoes-de-brasileiros.html</link>
-    <guid isPermaLink="true">https://www.agenciacidades.com.br/reportagens/2026/11/14/el-nino-desastres-atingem-1351-municipios-e-afetam-102-milhoes-de-brasileiros.html</guid>
-    <description><![CDATA[<div><img src="https://cdn1.agenciacidades.com.br/Folder/2026/11/23d8f7f2-a243-4cb7-95d5-235653d9248a/conversions/ppdc-raimundo-rosa-3446-1-large.webp" style="width: 100%;" /><div>Os&amp;nbsp;desastres naturais&amp;nbsp;e eventos extremos registrados entre julho e outubro de 2026 atingiram 10,2 milh&amp;otilde;es de brasil...</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://cdn1.agenciacidades.com.br/Folder/2026/11/23d8f7f2-a243-4cb7-95d5-235653d9248a/conversions/ppdc-raimundo-rosa-3446-1-large.webp" style="width: 100%;" /><div>Os&amp;nbsp;desastres naturais&amp;nbsp;e eventos extremos registrados entre julho e outubro de 2026 atingiram 10,2 milh&amp;otilde;es de brasil...</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Agência Cidades]]></dc:creator>
-    <pubDate>Sat, 21 Nov 2026 17:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://cdn1.agenciacidades.com.br/Folder/2026/11/23d8f7f2-a243-4cb7-95d5-235653d9248a/conversions/ppdc-raimundo-rosa-3446-1-large.webp" />
   </item>
 </channel>
 </rss>

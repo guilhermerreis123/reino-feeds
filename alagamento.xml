@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alagamento.xml</link>
   <description><![CDATA[As notícias mais importantes de "alagamento" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 29 Nov 2026 15:40:59 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 16:41:18 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Juiz de Fora registra chuva de 100 mm, e Prefeitura emite alerta máximo de nível 5]]></title>
+    <link>https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/29/juiz-de-fora-registra-chuva-de-100-mm-e-prefeitura-emite-alerta-maximo-de-nivel-5.ghtml</link>
+    <guid isPermaLink="true">https://g1.globo.com/mg/zona-da-mata/noticia/2026/11/29/juiz-de-fora-registra-chuva-de-100-mm-e-prefeitura-emite-alerta-maximo-de-nivel-5.ghtml</guid>
+    <description><![CDATA[<div><img src="https://s2-g1.glbimg.com/58o3vW2somPs06EyqMRwtAvp5cs=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/e/sBy8HPSm6VMJkIrUI5Xg/santa-luzia-foto.jpg" style="width: 100%;" /><div>Cidade teve alagamentos, transbordamento de córregos e do Rio Paraibuna, além de deslizamentos. Não há registro de feridos ou mortos.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://s2-g1.glbimg.com/58o3vW2somPs06EyqMRwtAvp5cs=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/e/sBy8HPSm6VMJkIrUI5Xg/santa-luzia-foto.jpg" style="width: 100%;" /><div>Cidade teve alagamentos, transbordamento de córregos e do Rio Paraibuna, além de deslizamentos. Não há registro de feridos ou mortos.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[G1]]></dc:creator>
+    <pubDate>Sun, 29 Nov 2026 16:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://s2-g1.glbimg.com/58o3vW2somPs06EyqMRwtAvp5cs=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/e/sBy8HPSm6VMJkIrUI5Xg/santa-luzia-foto.jpg" />
+  </item>
   <item>
     <title><![CDATA[Chuva no Rio: Barra registra acumulado de 123 milímetros, e cidade tem pontos de alagamento e interdições]]></title>
     <link>https://oglobo.globo.com/rio/noticia/2026/11/29/chuva-no-rio-barra-registra-acumulado-de-123-milimetros-e-cidade-tem-pontos-de-alagamento-e-interdicoes.ghtml</link>

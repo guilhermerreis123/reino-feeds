@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 29 Nov 2026 11:41:05 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:42:24 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Desastres naturais causam R$ 686,8 milhões em prejuízos em novembro]]></title>
     <link>https://vitorianews.com.br/desastres-naturais-causam-r-6868-milhoes-em-prejuizos-em-novembro</link>
@@ -45,16 +45,6 @@
     <dc:creator><![CDATA[www.gov.br]]></dc:creator>
     <pubDate>Mon, 23 Nov 2026 11:40:08 +0000</pubDate>
     <media:content medium="image" url="https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/23-11-2026-previsao-de-riscos-geo-hidrologicos-1/carrossel-destaques-risco-geo-hidro.jpg/@@images/c97bc30d-1a73-40c8-ab2c-b269dae27419.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[Temporal deixa quatro mortos e quase 20 mil atingidos no RS]]></title>
-    <link>https://tudooknoticias.com.br/brasil/temporal-deixa-quatro-mortos-e-quase-20-mil-atingidos-no-rs/</link>
-    <guid isPermaLink="true">https://tudooknoticias.com.br/brasil/temporal-deixa-quatro-mortos-e-quase-20-mil-atingidos-no-rs/</guid>
-    <description><![CDATA[<div><img src="https://tudooknoticias.com.br/wp-content/uploads/2026/11/gaucha-4.jpg" style="width: 100%;" /><div>O número de pessoas afetadas pelas fortes tempestades que atingiram o Rio Grande do Sul na madrugada de sexta-feira (20) se aproxima de 20 mil. De acordo com o balanço divulgado pela Defesa Civil na manhã deste sábado (21), 36 municípios registraram danos. Até o momento, são três mortos, 60 feridos, 50 desabrigados e 74 […]</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://tudooknoticias.com.br/wp-content/uploads/2026/11/gaucha-4.jpg" style="width: 100%;" /><div>O número de pessoas afetadas pelas fortes tempestades que atingiram o Rio Grande do Sul na madrugada de sexta-feira (20) se aproxima de 20 mil. De acordo com o balanço divulgado pela Defesa Civil na manhã deste sábado (21), 36 municípios registraram danos. Até o momento, são três mortos, 60 feridos, 50 desabrigados e 74 […]</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Tudo ok Notícias]]></dc:creator>
-    <pubDate>Sun, 22 Nov 2026 11:40:08 +0000</pubDate>
-    <media:content medium="image" url="https://tudooknoticias.com.br/wp-content/uploads/2026/11/gaucha-4.jpg" />
   </item>
 </channel>
 </rss>

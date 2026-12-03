@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 02 Dec 2026 13:40:08 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 03:48:38 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Cemaden divulga dados que confirmam a situação do El Niño de intensidade muito forte, com potencial para superar episódios de anos anteriores]]></title>
     <link>https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/cemaden-divulga-dados-que-confirmam-a-situacao-do-el-nino-de-intensidade-muito-forte-com-potencial-para-superar-anos-anteriores</link>
@@ -45,16 +45,6 @@
     <dc:creator><![CDATA[G1]]></dc:creator>
     <pubDate>Fri, 27 Nov 2026 14:40:03 +0000</pubDate>
     <media:content medium="image" url="https://s2-g1.glbimg.com/OR87GcNTgIs7SV8j9b9h7ZxPn7o=/3840x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/x/ToMaKFTdaVBFuQAj4tHA/globo-canal-4-20261125-2000-frame-149266.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[Sob El Niño, só uma de cada quatro cidades do Brasil tem protocolo para desastre natural]]></title>
-    <link>https://www.estadao.com.br/brasil/sob-el-nino-so-uma-de-cada-quatro-cidades-do-brasil-tem-protocolo-para-desastre-natural/</link>
-    <guid isPermaLink="true">https://www.estadao.com.br/brasil/sob-el-nino-so-uma-de-cada-quatro-cidades-do-brasil-tem-protocolo-para-desastre-natural/</guid>
-    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/Z5LUFVXBE5CJJK6EA3FCZEL4DI.jpg?quality=80&amp;auth=5972d5d90c7e0f80a8538839ee9b662c5736047794c3b075d66f213c06eab432&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Estudo do IBGE mostram que muitas prefeituras ainda usam observação visual para alertas, comprometendo precisão e antecipação de eventos extremos; apenas 34 municípios têm sistemas anticheia, como diques</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/Z5LUFVXBE5CJJK6EA3FCZEL4DI.jpg?quality=80&amp;auth=5972d5d90c7e0f80a8538839ee9b662c5736047794c3b075d66f213c06eab432&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Estudo do IBGE mostram que muitas prefeituras ainda usam observação visual para alertas, comprometendo precisão e antecipação de eventos extremos; apenas 34 municípios têm sistemas anticheia, como diques</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Estadão]]></dc:creator>
-    <pubDate>Wed, 25 Nov 2026 16:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/Z5LUFVXBE5CJJK6EA3FCZEL4DI.jpg?quality=80&amp;auth=5972d5d90c7e0f80a8538839ee9b662c5736047794c3b075d66f213c06eab432&amp;width=1200&amp;height=630&amp;smart=true" />
   </item>
 </channel>
 </rss>

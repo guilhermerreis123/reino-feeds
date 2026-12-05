@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alagamento.xml</link>
   <description><![CDATA[As notícias mais importantes de "alagamento" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 05 Dec 2026 11:40:58 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:40:49 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Chuva forte transborda rio, causa alagamento e faz cidade acionar alerta de enchente no ES]]></title>
     <link>https://g1.globo.com/es/espirito-santo/video/chuva-forte-transborda-rio-causa-alagamento-e-faz-cidade-acionar-alerta-de-enchente-no-es-15306050.ghtml</link>
@@ -55,16 +55,6 @@
     <dc:creator><![CDATA[O GLOBO]]></dc:creator>
     <pubDate>Sun, 29 Nov 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://s2-oglobo.glbimg.com/m_0gvSDfmLmsQoQwm7Hse_fky5M=/4160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/E/a/CxlkP6REqBJVDyRbdsUw/whatsapp-image-2026-11-26-at-08.24.29.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[Temporal causa mortes e desaloja mais de 100 pessoas na região de Campinas; veja estragos nas cidades]]></title>
-    <link>https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/25/chuva-provoca-alagamentos-quedas-de-arvores-e-deixa-familias-desalojadas-em-campinas-e-regiao.ghtml</link>
-    <guid isPermaLink="true">https://g1.globo.com/sp/campinas-regiao/noticia/2026/11/25/chuva-provoca-alagamentos-quedas-de-arvores-e-deixa-familias-desalojadas-em-campinas-e-regiao.ghtml</guid>
-    <description><![CDATA[<div><img src="https://s2-g1.glbimg.com/hR-GID4H6Z_UivijQila5QpNrsA=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/b/EpbZsASuim9hiM65WESQ/design-sem-nome-15-.png" style="width: 100%;" /><div>Chuva em Campinas e região causa alagamentos, quedas de árvores e deixa 104 desalojados em Sumaré após temporais atingirem cidades do interior paulista.</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://s2-g1.glbimg.com/hR-GID4H6Z_UivijQila5QpNrsA=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/b/EpbZsASuim9hiM65WESQ/design-sem-nome-15-.png" style="width: 100%;" /><div>Chuva em Campinas e região causa alagamentos, quedas de árvores e deixa 104 desalojados em Sumaré após temporais atingirem cidades do interior paulista.</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[G1]]></dc:creator>
-    <pubDate>Sat, 28 Nov 2026 11:40:08 +0000</pubDate>
-    <media:content medium="image" url="https://s2-g1.glbimg.com/hR-GID4H6Z_UivijQila5QpNrsA=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/b/EpbZsASuim9hiM65WESQ/design-sem-nome-15-.png" />
   </item>
 </channel>
 </rss>

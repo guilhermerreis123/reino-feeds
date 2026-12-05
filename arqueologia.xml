@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 05 Dec 2026 11:40:58 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 12:40:49 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Acampamentos de 1.200 anos na Boêmia podem ser de tropas de Carlos Magno]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/acampamentos-de-1-200-anos-na-boemia-podem-ser-de-tropas-de-carlos-magno.phtml</link>
@@ -135,16 +135,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Sat, 28 Nov 2026 17:40:07 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/farol-de-alexandria-1.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Justiça condena pecuarista a pagar multa de 200 mil por destruir ‘sinais de aliens’]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/justica-condena-pecuarista-a-pagar-multa-de-200-mil-por-destruir-sinais-de-aliens.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/justica-condena-pecuarista-a-pagar-multa-de-200-mil-por-destruir-sinais-de-aliens.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Justica-condena-pecuarista-a-pagar-multa-de-200-mil-por-destruir-‘sinais-de-aliens-.jpg" style="width: 100%;" /><div>Geoglifos, formações artificiais marcadas na terra, que foram desmanchadas por pecuarista do Acre renderão 200 mil em multas</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Justica-condena-pecuarista-a-pagar-multa-de-200-mil-por-destruir-‘sinais-de-aliens-.jpg" style="width: 100%;" /><div>Geoglifos, formações artificiais marcadas na terra, que foram desmanchadas por pecuarista do Acre renderão 200 mil em multas</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Sat, 28 Nov 2026 11:40:08 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Justica-condena-pecuarista-a-pagar-multa-de-200-mil-por-destruir-‘sinais-de-aliens-.jpg" />
   </item>
 </channel>
 </rss>

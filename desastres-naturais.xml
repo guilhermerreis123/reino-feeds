@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 05 Dec 2026 17:41:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:40:53 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Cemaden divulga dados que confirmam a situação do El Niño de intensidade muito forte, com potencial para superar episódios de anos anteriores]]></title>
     <link>https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/cemaden-divulga-dados-que-confirmam-a-situacao-do-el-nino-de-intensidade-muito-forte-com-potencial-para-superar-anos-anteriores</link>
@@ -25,16 +25,6 @@
     <dc:creator><![CDATA[Agência Incomparáveis]]></dc:creator>
     <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://www.agenciaincomparaveis.com/wp-content/uploads/2026/11/agencia-mabhiweld1a.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Desastres naturais causam R$ 686,8 milhões em prejuízos em novembro]]></title>
-    <link>https://vitorianews.com.br/desastres-naturais-causam-r-6868-milhoes-em-prejuizos-em-novembro</link>
-    <guid isPermaLink="true">https://vitorianews.com.br/desastres-naturais-causam-r-6868-milhoes-em-prejuizos-em-novembro</guid>
-    <description><![CDATA[<div><img src="https://vitorianews.com.br/storage/noticias-grande/news_6b0ab4f6b36d1.webp" style="width: 100%;" /><div>Sul e Sudeste foram as regiões mais atingidas até o dia 25, e o Paraná concentrou cerca de um terço das perdas registradas no país</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://vitorianews.com.br/storage/noticias-grande/news_6b0ab4f6b36d1.webp" style="width: 100%;" /><div>Sul e Sudeste foram as regiões mais atingidas até o dia 25, e o Paraná concentrou cerca de um terço das perdas registradas no país</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Vitória News]]></dc:creator>
-    <pubDate>Sat, 28 Nov 2026 17:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://vitorianews.com.br/storage/noticias-grande/news_6b0ab4f6b36d1.webp" />
   </item>
 </channel>
 </rss>

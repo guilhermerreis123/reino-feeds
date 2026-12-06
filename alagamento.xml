@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alagamento.xml</link>
   <description><![CDATA[As notícias mais importantes de "alagamento" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 10:40:46 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 11:41:17 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Chuva forte transborda rio, causa alagamento e faz cidade acionar alerta de enchente no ES]]></title>
     <link>https://g1.globo.com/es/espirito-santo/video/chuva-forte-transborda-rio-causa-alagamento-e-faz-cidade-acionar-alerta-de-enchente-no-es-15306050.ghtml</link>
@@ -45,16 +45,6 @@
     <dc:creator><![CDATA[G1]]></dc:creator>
     <pubDate>Sun, 29 Nov 2026 16:40:07 +0000</pubDate>
     <media:content medium="image" url="https://s2-g1.glbimg.com/58o3vW2somPs06EyqMRwtAvp5cs=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/e/sBy8HPSm6VMJkIrUI5Xg/santa-luzia-foto.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Chuva no Rio: Barra registra acumulado de 123 milímetros, e cidade tem pontos de alagamento e interdições]]></title>
-    <link>https://oglobo.globo.com/rio/noticia/2026/11/29/chuva-no-rio-barra-registra-acumulado-de-123-milimetros-e-cidade-tem-pontos-de-alagamento-e-interdicoes.ghtml</link>
-    <guid isPermaLink="true">https://oglobo.globo.com/rio/noticia/2026/11/29/chuva-no-rio-barra-registra-acumulado-de-123-milimetros-e-cidade-tem-pontos-de-alagamento-e-interdicoes.ghtml</guid>
-    <description><![CDATA[<div><img src="https://s2-oglobo.glbimg.com/m_0gvSDfmLmsQoQwm7Hse_fky5M=/4160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/E/a/CxlkP6REqBJVDyRbdsUw/whatsapp-image-2026-11-26-at-08.24.29.jpeg" style="width: 100%;" /><div>Temporal atingiu diferentes regiões da capital entre a noite de sábado e a madrugada deste domingo; Inmet mantém alerta laranja para a Região Metropolitana e o Sul Fluminense</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://s2-oglobo.glbimg.com/m_0gvSDfmLmsQoQwm7Hse_fky5M=/4160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/E/a/CxlkP6REqBJVDyRbdsUw/whatsapp-image-2026-11-26-at-08.24.29.jpeg" style="width: 100%;" /><div>Temporal atingiu diferentes regiões da capital entre a noite de sábado e a madrugada deste domingo; Inmet mantém alerta laranja para a Região Metropolitana e o Sul Fluminense</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[O GLOBO]]></dc:creator>
-    <pubDate>Sun, 29 Nov 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://s2-oglobo.glbimg.com/m_0gvSDfmLmsQoQwm7Hse_fky5M=/4160x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/E/a/CxlkP6REqBJVDyRbdsUw/whatsapp-image-2026-11-26-at-08.24.29.jpeg" />
   </item>
 </channel>
 </rss>

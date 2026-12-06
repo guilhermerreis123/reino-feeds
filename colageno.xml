@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/colageno.xml</link>
   <description><![CDATA[As notícias mais importantes de "colágeno" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 10:40:46 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 11:41:17 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Tomar colágeno ajuda a prevenir a queda de cabelo? Isto é o que a ciência realmente diz]]></title>
+    <link>https://gq.globo.com/cuidados-pessoais/noticia/2026/12/tomar-colageno-ajuda-a-prevenir-a-queda-de-cabelo-isto-e-o-que-a-ciencia-realmente-diz.ghtml</link>
+    <guid isPermaLink="true">https://gq.globo.com/cuidados-pessoais/noticia/2026/12/tomar-colageno-ajuda-a-prevenir-a-queda-de-cabelo-isto-e-o-que-a-ciencia-realmente-diz.ghtml</guid>
+    <description><![CDATA[<div><img src="https://s2-gq.glbimg.com/maB0BeSXydkeDrrkjJc4DUCw4-I=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/n/u/RhvUXjQfavjhxzSxSa5g/homem-queda-cabelo-gq.jpg" style="width: 100%;" /><div>Muitas coisas podem causar e acelerar a calvície; será que o colágeno pode seu um aliado?</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://s2-gq.glbimg.com/maB0BeSXydkeDrrkjJc4DUCw4-I=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/n/u/RhvUXjQfavjhxzSxSa5g/homem-queda-cabelo-gq.jpg" style="width: 100%;" /><div>Muitas coisas podem causar e acelerar a calvície; será que o colágeno pode seu um aliado?</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Globo]]></dc:creator>
+    <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://s2-gq.glbimg.com/maB0BeSXydkeDrrkjJc4DUCw4-I=/1600x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_71a8fe14ac6d40bd993eb59f7203fe6f/internal_photos/bs/2026/n/u/RhvUXjQfavjhxzSxSa5g/homem-queda-cabelo-gq.jpg" />
+  </item>
   <item>
     <title><![CDATA[‘Comer skincare’: gelatina com frutas pode estimular o colágeno da pele? Entenda receita das redes]]></title>
     <link>https://www.estadao.com.br/pulsa/nutricao/comer-skincare-gelatina-com-frutas-pode-estimular-o-colageno-da-pele-entenda-receita-das-redes/</link>
@@ -45,16 +55,6 @@
     <dc:creator><![CDATA[Instagram]]></dc:creator>
     <pubDate>Mon, 30 Nov 2026 11:40:09 +0000</pubDate>
     
-  </item>
-  <item>
-    <title><![CDATA[‘Comer skincare’: gelatina com frutas pode estimular o colágeno da pele? Entenda receita das redes]]></title>
-    <link>https://www.estadao.com.br/em-alta/pulsa/nutricao/comer-skincare-gelatina-com-frutas-pode-estimular-o-colageno-da-pele-entenda-receita-das-redes/</link>
-    <guid isPermaLink="true">https://www.estadao.com.br/em-alta/pulsa/nutricao/comer-skincare-gelatina-com-frutas-pode-estimular-o-colageno-da-pele-entenda-receita-das-redes/</guid>
-    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/HJSLGCLMF5BL5ALVVY72K2I22A.jpg?quality=80&amp;auth=50643ac0e7a79385980ea48ec9f7d502b481db2313a6c6cb16a250c014e4be47&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Mistura reúne proteínas e vitaminas e promete deixar a pele mais firme e viçosa; especialistas explicam o que há de evidência sobre a nova tendência</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/HJSLGCLMF5BL5ALVVY72K2I22A.jpg?quality=80&amp;auth=50643ac0e7a79385980ea48ec9f7d502b481db2313a6c6cb16a250c014e4be47&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Mistura reúne proteínas e vitaminas e promete deixar a pele mais firme e viçosa; especialistas explicam o que há de evidência sobre a nova tendência</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Estadão]]></dc:creator>
-    <pubDate>Sun, 29 Nov 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/HJSLGCLMF5BL5ALVVY72K2I22A.jpg?quality=80&amp;auth=50643ac0e7a79385980ea48ec9f7d502b481db2313a6c6cb16a250c014e4be47&amp;width=1200&amp;height=630&amp;smart=true" />
   </item>
 </channel>
 </rss>

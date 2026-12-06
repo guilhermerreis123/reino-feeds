@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/exame-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:exame.com imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 10:40:46 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 11:41:17 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Mata Maravilha: torres de 80 andares vão bancar projeto de R$ 5 bi no Porto do Rio]]></title>
+    <link>https://exame.com/mercado-imobiliario/mata-maravilha-torres-de-80-andares-vao-bancar-projeto-de-r-5-bi-no-porto-do-rio/</link>
+    <guid isPermaLink="true">https://exame.com/mercado-imobiliario/mata-maravilha-torres-de-80-andares-vao-bancar-projeto-de-r-5-bi-no-porto-do-rio/</guid>
+    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" style="width: 100%;" /><div>Mata Maravilha, da Autonomy Capital, quer restaurar o Moinho Fluminense e erguer moradias, hotel e escritórios em 500 mil metros quadrados na Gamboa</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" style="width: 100%;" /><div>Mata Maravilha, da Autonomy Capital, quer restaurar o Moinho Fluminense e erguer moradias, hotel e escritórios em 500 mil metros quadrados na Gamboa</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Exame]]></dc:creator>
+    <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" />
+  </item>
   <item>
     <title><![CDATA[Prédio da Telesp é um dos 69 retrofits de um país com 11,4 milhões de imóveis vagos]]></title>
     <link>https://exame.com/mercado-imobiliario/predio-da-telesp-e-um-dos-69-retrofits-de-um-pais-com-114-milhoes-de-imoveis-vagos/</link>
@@ -15,16 +25,6 @@
     <dc:creator><![CDATA[Exame]]></dc:creator>
     <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/11/basilio177_antes_depois.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Casa própria pode ficar até 20% mais barata com uma única regra; entenda a proposta]]></title>
-    <link>https://exame.com/mercado-imobiliario/casa-propria-pode-ficar-ate-20-mais-barata-com-uma-unica-regra-entenda-a-proposta/</link>
-    <guid isPermaLink="true">https://exame.com/mercado-imobiliario/casa-propria-pode-ficar-ate-20-mais-barata-com-uma-unica-regra-entenda-a-proposta/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2025/09/MONTAGENS-SITE-15.jpg" style="width: 100%;" /><div>Código de obras nacional cortaria 12% do preço, estima a Abrainc; somado à industrialização das obras, o corte chega a 20%</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2025/09/MONTAGENS-SITE-15.jpg" style="width: 100%;" /><div>Código de obras nacional cortaria 12% do preço, estima a Abrainc; somado à industrialização das obras, o corte chega a 20%</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Sun, 29 Nov 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2025/09/MONTAGENS-SITE-15.jpg" />
   </item>
 </channel>
 </rss>

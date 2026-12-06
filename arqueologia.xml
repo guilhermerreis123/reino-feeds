@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 10:40:46 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 11:41:17 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Após erro de 190 anos arqueólogos descobrem paradeiro de câmara funerária de faraó]]></title>
+    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/apos-erro-de-190-anos-arqueologos-descobrem-paradeiro-de-camara-funeraria-de-farao.phtml</link>
+    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/apos-erro-de-190-anos-arqueologos-descobrem-paradeiro-de-camara-funeraria-de-farao.phtml</guid>
+    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-05T074752.527.jpg" style="width: 100%;" /><div>Nova investigação revelou que pesquisadores estavam procurando por câmara funerária no lugar errado; entenda!</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-05T074752.527.jpg" style="width: 100%;" /><div>Nova investigação revelou que pesquisadores estavam procurando por câmara funerária no lugar errado; entenda!</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
+    <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-05T074752.527.jpg" />
+  </item>
   <item>
     <title><![CDATA[Crânios achados sob anfiteatro romano na Espanha podem ser ligados às Guerras Púnicas]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/cranios-achados-sob-anfiteatro-romano-na-espanha-podem-ser-ligados-as-guerras-punicas.phtml</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[Globo]]></dc:creator>
     <pubDate>Sun, 29 Nov 2026 16:40:07 +0000</pubDate>
     <media:content medium="image" url="https://s2-galileu.glbimg.com/0Ut_d6hH9SE2SMLooPtT5HF3zEM=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/x/F/nwDZjnSAqjON3tdhC1SA/kb3bsfyy5qhsd4pf7ceb2x-1400-80.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[Ruínas monumentais em Alexandria podem esconder antigo túmulo real]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/ruinas-monumentais-em-alexandria-podem-esconder-antigo-tumulo-real.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/ruinas-monumentais-em-alexandria-podem-esconder-antigo-tumulo-real.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Modelo-AH-1280_720-19-1.jpg" style="width: 100%;" /><div>Fundações de um edifício imponente e um túnel subterrâneo foram encontrados no antigo Bairro Real, onde escavações tentam reconstituir a paisagem da cidade</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Modelo-AH-1280_720-19-1.jpg" style="width: 100%;" /><div>Fundações de um edifício imponente e um túnel subterrâneo foram encontrados no antigo Bairro Real, onde escavações tentam reconstituir a paisagem da cidade</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Sun, 29 Nov 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Modelo-AH-1280_720-19-1.jpg" />
   </item>
 </channel>
 </rss>

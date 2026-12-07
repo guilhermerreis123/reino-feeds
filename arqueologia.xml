@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 06 Dec 2026 16:40:24 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 03:41:50 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Discos de pedra da Idade do Bronze podem ter sido usados ​​para rastrear corpos celestes]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/discos-de-pedra-da-idade-do-bronze-podem-ter-sido-usados-para-rastrear-corpos-celestes.phtml</link>
@@ -135,16 +135,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Mon, 30 Nov 2026 11:40:09 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Modelo-AH-1280_720-7-3.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Descoberto na Grécia templo de 2,9 mil anos dedicado a deusa da caça]]></title>
-    <link>https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/11/descoberto-na-grecia-templo-de-29-mil-anos-dedicado-a-deusa-da-caca.ghtml</link>
-    <guid isPermaLink="true">https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/11/descoberto-na-grecia-templo-de-29-mil-anos-dedicado-a-deusa-da-caca.ghtml</guid>
-    <description><![CDATA[<div><img src="https://s2-galileu.glbimg.com/0Ut_d6hH9SE2SMLooPtT5HF3zEM=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/x/F/nwDZjnSAqjON3tdhC1SA/kb3bsfyy5qhsd4pf7ceb2x-1400-80.jpeg" style="width: 100%;" /><div>Achados arqueológicos em uma montanha da ilha grega de Eubeia revelam práticas religiosas que atravessaram séculos e podem estar relacionadas ao culto de Ártemis</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://s2-galileu.glbimg.com/0Ut_d6hH9SE2SMLooPtT5HF3zEM=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/x/F/nwDZjnSAqjON3tdhC1SA/kb3bsfyy5qhsd4pf7ceb2x-1400-80.jpeg" style="width: 100%;" /><div>Achados arqueológicos em uma montanha da ilha grega de Eubeia revelam práticas religiosas que atravessaram séculos e podem estar relacionadas ao culto de Ártemis</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Globo]]></dc:creator>
-    <pubDate>Sun, 29 Nov 2026 16:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://s2-galileu.glbimg.com/0Ut_d6hH9SE2SMLooPtT5HF3zEM=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/x/F/nwDZjnSAqjON3tdhC1SA/kb3bsfyy5qhsd4pf7ceb2x-1400-80.jpeg" />
   </item>
 </channel>
 </rss>

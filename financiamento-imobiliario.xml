@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 15:41:16 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:40:47 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[A bomba que o pacote fiscal pode jogar no colo das incorporadoras]]></title>
+    <link>https://veja.abril.com.br/economia/a-bomba-que-o-pacote-fiscal-pode-jogar-no-colo-das-incorporadoras/</link>
+    <guid isPermaLink="true">https://veja.abril.com.br/economia/a-bomba-que-o-pacote-fiscal-pode-jogar-no-colo-das-incorporadoras/</guid>
+    <description><![CDATA[<div><img src="https://veja.abril.com.br/wp-content/uploads/2026/12/55694953602_4b8f82bd09_o.jpg?quality=70&amp;strip=info&amp;resize=1200,630&amp;crop=1" style="width: 100%;" /><div>Tributação de títulos imobiliários ameaça encarecer o crédito e transferir mais riscos financeiros para as empresas de construção civil</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://veja.abril.com.br/wp-content/uploads/2026/12/55694953602_4b8f82bd09_o.jpg?quality=70&amp;strip=info&amp;resize=1200,630&amp;crop=1" style="width: 100%;" /><div>Tributação de títulos imobiliários ameaça encarecer o crédito e transferir mais riscos financeiros para as empresas de construção civil</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[VEJA]]></dc:creator>
+    <pubDate>Tue, 08 Dec 2026 16:40:08 +0000</pubDate>
+    <media:content medium="image" url="https://veja.abril.com.br/wp-content/uploads/2026/12/55694953602_4b8f82bd09_o.jpg?quality=70&amp;strip=info&amp;resize=1200,630&amp;crop=1" />
+  </item>
   <item>
     <title><![CDATA[Cortes da Selic não chegam ao financiamento imobiliário: juros seguem perto de 10,7% ao ano]]></title>
     <link>https://portas.com.br/noticias/financiamento-imobiliario-juros-queda-selic/</link>
@@ -85,16 +95,6 @@
     <dc:creator><![CDATA[difusoramossoro.com.br]]></dc:creator>
     <pubDate>Thu, 03 Dec 2026 12:40:08 +0000</pubDate>
     <media:content medium="image" url="https://difusoramossoro.com.br/wp-content/uploads/2026/12/ReU3G2dZWMaTzsfpHFzzdM2xpTlP98tlDdER7aOdYP2hFPIVQXBEdn6php7ae36xDLn0gT_OkHyjXdnaGDkz2np-1g8JCs_E1hE-R773iMwJeoecmO9ww9slRsIBI8Hid6ccN10YoALgXrjcv6enWAV7yr3X3ZZfbeiJ0m0C0r8yh2RoXnW-5hTm1ADPMLqx-scaled.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Itaú entra no Minha Casa, Minha Vida e passa a financiar imóveis usados da Faixa 3]]></title>
-    <link>https://portas.com.br/noticias/itau-minha-casa-minha-vida-caixa-credito-imobiliario/</link>
-    <guid isPermaLink="true">https://portas.com.br/noticias/itau-minha-casa-minha-vida-caixa-credito-imobiliario/</guid>
-    <description><![CDATA[<div><img src="https://uploads.portas.com.br/2026/11/social-modelo-corte-foto-portas-330974.jpg" style="width: 100%;" /><div>O banco começa pelos imóveis usados da Faixa 3 e pelo Pró-Cotista, em oferta gradual, e deve ampliar a disputa com a Caixa por clientes de renda intermediária, segundo especialistas.</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://uploads.portas.com.br/2026/11/social-modelo-corte-foto-portas-330974.jpg" style="width: 100%;" /><div>O banco começa pelos imóveis usados da Faixa 3 e pelo Pró-Cotista, em oferta gradual, e deve ampliar a disputa com a Caixa por clientes de renda intermediária, segundo especialistas.</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[portas.com.br]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 16:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://uploads.portas.com.br/2026/11/social-modelo-corte-foto-portas-330974.jpg" />
   </item>
 </channel>
 </rss>

@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 15:41:16 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:40:47 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Selo de deusa sugere domínio helenístico em Jerusalém antes da Revolta dos Macabeus]]></title>
+    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/selo-de-deusa-sugere-dominio-helenistico-em-jerusalem-antes-da-revolta-dos-macabeus.phtml</link>
+    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/selo-de-deusa-sugere-dominio-helenistico-em-jerusalem-antes-da-revolta-dos-macabeus.phtml</guid>
+    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-3-2.jpg" style="width: 100%;" /><div>Peça de argila com representação da deusa grega Tique foi encontrada em sedimentos do Monte do Templo e tem datação estimada entre 168 e 167 antes da era comum</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-3-2.jpg" style="width: 100%;" /><div>Peça de argila com representação da deusa grega Tique foi encontrada em sedimentos do Monte do Templo e tem datação estimada entre 168 e 167 antes da era comum</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
+    <pubDate>Tue, 08 Dec 2026 16:40:08 +0000</pubDate>
+    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-3-2.jpg" />
+  </item>
   <item>
     <title><![CDATA[Construção de madeira pré-histórica é encontrada submersa no mar da Croácia]]></title>
     <link>https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/construcao-de-madeira-pre-historica-e-encontrada-submersa-no-mar-da-croacia.ghtml</link>
@@ -115,16 +125,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Wed, 02 Dec 2026 11:40:08 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/esqueleto-23.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Estrutura egípcia de 2.600 anos é encontrada enterrada no Delta do Nilo]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/estrutura-egipcia-de-2-600-anos-e-encontrada-enterrada-no-delta-do-nilo.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/estrutura-egipcia-de-2-600-anos-e-encontrada-enterrada-no-delta-do-nilo.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-183.png" style="width: 100%;" /><div>Detectado por satélites e sensores terrestres, edifício de tijolos de barro pode revelar técnicas de construção usadas no Egito Antigo</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-183.png" style="width: 100%;" /><div>Detectado por satélites e sensores terrestres, edifício de tijolos de barro pode revelar técnicas de construção usadas no Egito Antigo</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 16:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-183.png" />
   </item>
 </channel>
 </rss>

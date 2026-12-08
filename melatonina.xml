@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/melatonina.xml</link>
   <description><![CDATA[As notícias mais importantes de "melatonina" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 15:41:16 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:40:47 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Melatonina com exercício previnem perda óssea da menopausa]]></title>
     <link>https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/melatonina-com-exercicio-previnem-perda-ossea-da-menopausa/</link>
@@ -35,16 +35,6 @@
     <dc:creator><![CDATA[Portal SGC]]></dc:creator>
     <pubDate>Thu, 03 Dec 2026 17:40:07 +0000</pubDate>
     <media:content medium="image" url="https://sgc.com.br/images/2026/12/01/17961628786b0f453e90168.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Exercício físico combinado à melatonina pode reduzir perda óssea na menopausa]]></title>
-    <link>https://jornaldafronteira.com.br/exercicio-fisico-combinado-a-melatonina/</link>
-    <guid isPermaLink="true">https://jornaldafronteira.com.br/exercicio-fisico-combinado-a-melatonina/</guid>
-    <description><![CDATA[<div>Exercício físico combinado à melatonina pode reduzir perda óssea na menopausa</div>]]></description>
-    <content:encoded><![CDATA[<div>Exercício físico combinado à melatonina pode reduzir perda óssea na menopausa</div>]]></content:encoded>
-    <dc:creator><![CDATA[Jornal da Fronteira]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 16:40:06 +0000</pubDate>
-    
   </item>
 </channel>
 </rss>

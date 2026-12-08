@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 10:40:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 11:41:02 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Construção de madeira pré-histórica é encontrada submersa no mar da Croácia]]></title>
+    <link>https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/construcao-de-madeira-pre-historica-e-encontrada-submersa-no-mar-da-croacia.ghtml</link>
+    <guid isPermaLink="true">https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/construcao-de-madeira-pre-historica-e-encontrada-submersa-no-mar-da-croacia.ghtml</guid>
+    <description><![CDATA[<div><img src="https://s2-galileu.glbimg.com/i6szX_zJKBHxRXmlvC83B2S2HOQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/f/G/HgHo5UT2yvesn15kyP3Q/zadar-uni-punta-archeology-discovery-underwater-1.jpeg" style="width: 100%;" /><div>Construção submersa tem cerca de 150 metros de comprimento e pode ter servido de base para uma estrutura de pedra ou como uma ponte</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://s2-galileu.glbimg.com/i6szX_zJKBHxRXmlvC83B2S2HOQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/f/G/HgHo5UT2yvesn15kyP3Q/zadar-uni-punta-archeology-discovery-underwater-1.jpeg" style="width: 100%;" /><div>Construção submersa tem cerca de 150 metros de comprimento e pode ter servido de base para uma estrutura de pedra ou como uma ponte</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Globo]]></dc:creator>
+    <pubDate>Tue, 08 Dec 2026 11:40:13 +0000</pubDate>
+    <media:content medium="image" url="https://s2-galileu.glbimg.com/i6szX_zJKBHxRXmlvC83B2S2HOQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/f/G/HgHo5UT2yvesn15kyP3Q/zadar-uni-punta-archeology-discovery-underwater-1.jpeg" />
+  </item>
   <item>
     <title><![CDATA[Arqueólogos encontram armadura de ferro de 2.200 anos no mausoléu do primeiro imperador chinês]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologos-encontram-armadura-de-ferro-de-2-200-anos-no-mausoleu-do-primeiro-imperador-chines.phtml</link>
@@ -115,16 +125,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Tue, 01 Dec 2026 16:40:06 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-183.png" />
-  </item>
-  <item>
-    <title><![CDATA[Tumba da Dinastia Han revela depósito com três toneladas de moedas]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/tumba-da-dinastia-han-revela-deposito-com-tres-toneladas-de-moedas.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/tumba-da-dinastia-han-revela-deposito-com-tres-toneladas-de-moedas.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-190.png" style="width: 100%;" /><div>Achado reúne 2,25 milhões de moedas de cobre e um mural mitológico em tumba atribuída a um descendente da realeza Han chinesa</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-190.png" style="width: 100%;" /><div>Achado reúne 2,25 milhões de moedas de cobre e um mural mitológico em tumba atribuída a um descendente da realeza Han chinesa</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/11/Italian-Carabinieri-Press-OfficeAFP-190.png" />
   </item>
 </channel>
 </rss>

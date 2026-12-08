@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario-brasilia.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário brasília" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 10:40:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 11:41:02 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Governo quer corrigir distorções no IPTU de 722 mil imóveis do DF]]></title>
+    <link>https://www.metropoles.com/distrito-federal/governo-quer-corrigir-distorcoes-no-iptu-de-722-mil-imoveis-do-df</link>
+    <guid isPermaLink="true">https://www.metropoles.com/distrito-federal/governo-quer-corrigir-distorcoes-no-iptu-de-722-mil-imoveis-do-df</guid>
+    <description><![CDATA[<div><img src="https://i.metroimg.com/YXY14uIs_8QXizKJ0PbVV8eTJwfbUcm7g2mLBLbWTJ0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/screenshot_782-1.png" style="width: 100%;" /><div>Segundo estudo da Secretaria Executiva da Receita do DF, imóveis vizinhos com as mesmas características pagam valores diferentes no IPTU</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://i.metroimg.com/YXY14uIs_8QXizKJ0PbVV8eTJwfbUcm7g2mLBLbWTJ0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/screenshot_782-1.png" style="width: 100%;" /><div>Segundo estudo da Secretaria Executiva da Receita do DF, imóveis vizinhos com as mesmas características pagam valores diferentes no IPTU</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Metrópoles]]></dc:creator>
+    <pubDate>Tue, 08 Dec 2026 11:40:13 +0000</pubDate>
+    <media:content medium="image" url="https://i.metroimg.com/YXY14uIs_8QXizKJ0PbVV8eTJwfbUcm7g2mLBLbWTJ0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/screenshot_782-1.png" />
+  </item>
   <item>
     <title><![CDATA[Golpistas anunciam casas de alto padrão por "precinho" no DF. Veja alertas]]></title>
     <link>https://www.metropoles.com/distrito-federal/golpistas-anunciam-casas-de-alto-padrao-por-precinho-no-df-veja-alertas</link>
@@ -65,16 +75,6 @@
     <dc:creator><![CDATA[Times Brasil | CNBC]]></dc:creator>
     <pubDate>Wed, 02 Dec 2026 11:40:08 +0000</pubDate>
     <media:content medium="image" url="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/11/8b232c01-pib-de-sao-paulo-avanca-15-nos-primeiros-meses-de-2026.webp" />
-  </item>
-  <item>
-    <title><![CDATA[Mercado imobiliário deve enfrentar 2027 com crédito mais seletivo e juros ainda elevados]]></title>
-    <link>https://jornaldebrasilia.com.br/blogs-e-colunas/analice-nicolau/mercado-imobiliario-deve-enfrentar-2027-com-credito-mais-seletivo-e-juros-ainda-elevados/</link>
-    <guid isPermaLink="true">https://jornaldebrasilia.com.br/blogs-e-colunas/analice-nicolau/mercado-imobiliario-deve-enfrentar-2027-com-credito-mais-seletivo-e-juros-ainda-elevados/</guid>
-    <description><![CDATA[<div><img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/30131532/16x9.png" style="width: 100%;" /><div>Projeções indicam crescimento econômico moderado, mudanças no financiamento habitacional e maior exigência de planejamento por parte de compradores e investidores O mercado imobiliário brasileiro encerra 2026 com resultados expressivos, mas deve enfrentar um cenário mais desafiador no próximo ano. Mesmo diante da manutenção dos juros em patamares elevados, a Associação…</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/30131532/16x9.png" style="width: 100%;" /><div>Projeções indicam crescimento econômico moderado, mudanças no financiamento habitacional e maior exigência de planejamento por parte de compradores e investidores O mercado imobiliário brasileiro encerra 2026 com resultados expressivos, mas deve enfrentar um cenário mais desafiador no próximo ano. Mesmo diante da manutenção dos juros em patamares elevados, a Associação…</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Jornal de Brasília]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/11/30131532/16x9.png" />
   </item>
 </channel>
 </rss>

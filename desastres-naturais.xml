@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 10:40:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 11:41:02 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Tempestades no Sul deixam mortos e provocam alerta para novos danos]]></title>
     <link>https://jornalceleiro.com.br/2026/11/tempestades-no-sul-deixam-mortos-e-provocam-alerta-para-novos-danos/</link>
@@ -25,16 +25,6 @@
     <dc:creator><![CDATA[www.gov.br]]></dc:creator>
     <pubDate>Tue, 01 Dec 2026 16:40:06 +0000</pubDate>
     <media:content medium="image" url="https://www.gov.br/cemaden/pt-br/assuntos/noticias-cemaden/cemaden-divulga-dados-que-confirmam-a-situacao-do-el-nino-de-intensidade-muito-forte-com-potencial-para-superar-anos-anteriores/figura-1-anomalias-de-tsm-original-nt-cemaden-nov-2026.png/@@images/cb6c0db2-1dd3-437e-bc05-9b07b97887c1.png" />
-  </item>
-  <item>
-    <title><![CDATA[Rio ativa gabinete de crise após chuvas e mantém alerta de inundações]]></title>
-    <link>https://www.agenciaincomparaveis.com/rio-gabinete-crise-chuvas/</link>
-    <guid isPermaLink="true">https://www.agenciaincomparaveis.com/rio-gabinete-crise-chuvas/</guid>
-    <description><![CDATA[<div><img src="https://www.agenciaincomparaveis.com/wp-content/uploads/2026/11/agencia-mabhiweld1a.jpg" style="width: 100%;" /><div>Governo do Rio mobiliza Defesa Civil e Bombeiros após temporais. Levy Gasparian tem risco muito alto de inundação; trecho da RJ-151 segue interditado.</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.agenciaincomparaveis.com/wp-content/uploads/2026/11/agencia-mabhiweld1a.jpg" style="width: 100%;" /><div>Governo do Rio mobiliza Defesa Civil e Bombeiros após temporais. Levy Gasparian tem risco muito alto de inundação; trecho da RJ-151 segue interditado.</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Agência Incomparáveis]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://www.agenciaincomparaveis.com/wp-content/uploads/2026/11/agencia-mabhiweld1a.jpg" />
   </item>
 </channel>
 </rss>

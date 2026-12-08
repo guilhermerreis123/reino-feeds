@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/colageno.xml</link>
   <description><![CDATA[As notícias mais importantes de "colágeno" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 10:40:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 11:41:02 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Tomar colágeno ajuda a prevenir a queda de cabelo? Isto é o que a ciência realmente diz]]></title>
     <link>https://gq.globo.com/cuidados-pessoais/noticia/2026/12/tomar-colageno-ajuda-a-prevenir-a-queda-de-cabelo-isto-e-o-que-a-ciencia-realmente-diz.ghtml</link>
@@ -35,16 +35,6 @@
     <dc:creator><![CDATA[GZH]]></dc:creator>
     <pubDate>Wed, 02 Dec 2026 11:40:08 +0000</pubDate>
     <media:content medium="image" url="https://www.rbsdirect.com.br/filestore/7/8/2/8/2/2/6_84c89c2e28e79fd/6228287_672b16b37082de0.jpg?w=1200&amp;h=675&amp;a=c&amp;version=1575255600" />
-  </item>
-  <item>
-    <title><![CDATA[Tomar colágeno funciona? O que a ciência diz sobre pele e articulações]]></title>
-    <link>https://exame.com/ciencia/tomar-colageno-funciona-o-que-a-ciencia-diz-sobre-pele-e-articulacoes/</link>
-    <guid isPermaLink="true">https://exame.com/ciencia/tomar-colageno-funciona-o-que-a-ciencia-diz-sobre-pele-e-articulacoes/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/11/colageno.webp" style="width: 100%;" /><div>Tomar colágeno funciona? Veja o que os estudos mostram para pele e articulações, o que a Anvisa permite dizer no rótulo e quanto tomar por dia</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/11/colageno.webp" style="width: 100%;" /><div>Tomar colágeno funciona? Veja o que os estudos mostram para pele e articulações, o que a Anvisa permite dizer no rótulo e quanto tomar por dia</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/11/colageno.webp" />
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/exame-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:exame.com imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 08 Dec 2026 10:40:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 11:41:02 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Antiga sede da Semp Toshiba é descontaminada e deve virar Minha Casa, Minha Vida]]></title>
     <link>https://exame.com/mercado-imobiliario/antiga-sede-da-semp-toshiba-e-descontaminada-e-deve-virar-minha-casa-minha-vida/</link>
@@ -25,16 +25,6 @@
     <dc:creator><![CDATA[Exame]]></dc:creator>
     <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" />
-  </item>
-  <item>
-    <title><![CDATA[Prédio da Telesp é um dos 69 retrofits de um país com 11,4 milhões de imóveis vagos]]></title>
-    <link>https://exame.com/mercado-imobiliario/predio-da-telesp-e-um-dos-69-retrofits-de-um-pais-com-114-milhoes-de-imoveis-vagos/</link>
-    <guid isPermaLink="true">https://exame.com/mercado-imobiliario/predio-da-telesp-e-um-dos-69-retrofits-de-um-pais-com-114-milhoes-de-imoveis-vagos/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/11/basilio177_antes_depois.jpg" style="width: 100%;" /><div>Estudo da Brain com o Santander aponta passivos da obra e burocracia como entraves; no Centro de SP, a Metaforma financiou o Basílio 177 com FII e CRI</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/11/basilio177_antes_depois.jpg" style="width: 100%;" /><div>Estudo da Brain com o Santander aponta passivos da obra e burocracia como entraves; no Centro de SP, a Metaforma financiou o Basílio 177 com FII e CRI</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Tue, 01 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/11/basilio177_antes_depois.jpg" />
   </item>
 </channel>
 </rss>

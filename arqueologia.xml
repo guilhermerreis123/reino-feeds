@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 09 Dec 2026 10:40:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 11:40:43 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Ânfora de 2 mil anos revela mistura de vinho e plantas psicoativas no Egito antigo]]></title>
+    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/anfora-de-2-mil-anos-revela-mistura-de-vinho-e-plantas-psicoativas-no-egito-antigo.phtml</link>
+    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/anfora-de-2-mil-anos-revela-mistura-de-vinho-e-plantas-psicoativas-no-egito-antigo.phtml</guid>
+    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-48.png" style="width: 100%;" /><div>Análises em uma ânfora encontrada no Egito identificaram resíduos de vinho, ópio e possíveis plantas usadas em práticas medicinais e rituais</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-48.png" style="width: 100%;" /><div>Análises em uma ânfora encontrada no Egito identificaram resíduos de vinho, ópio e possíveis plantas usadas em práticas medicinais e rituais</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
+    <pubDate>Wed, 09 Dec 2026 11:40:09 +0000</pubDate>
+    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-48.png" />
+  </item>
   <item>
     <title><![CDATA[Selo de deusa sugere domínio helenístico em Jerusalém antes da Revolta dos Macabeus]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/selo-de-deusa-sugere-dominio-helenistico-em-jerusalem-antes-da-revolta-dos-macabeus.phtml</link>
@@ -115,16 +125,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Thu, 03 Dec 2026 12:40:08 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-4.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Antigos indonésios arrancavam dentes saudáveis há 3.700 anos]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/antigos-indonesios-arrancavam-dentes-saudaveis-ha-3-700-anos.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/antigos-indonesios-arrancavam-dentes-saudaveis-ha-3-700-anos.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/esqueleto-23.jpg" style="width: 100%;" /><div>Análise de quatro indivíduos de até 3.700 anos encontrados na Indonésia aponta que remoção dentária servia como marcador de identidade e status</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/esqueleto-23.jpg" style="width: 100%;" /><div>Análise de quatro indivíduos de até 3.700 anos encontrados na Indonésia aponta que remoção dentária servia como marcador de identidade e status</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Wed, 02 Dec 2026 11:40:08 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/esqueleto-23.jpg" />
   </item>
 </channel>
 </rss>

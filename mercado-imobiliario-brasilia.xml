@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario-brasilia.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário brasília" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 09 Dec 2026 10:40:46 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 11:40:43 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA]]></title>
+    <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca</link>
+    <guid isPermaLink="true">https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca</guid>
+    <description><![CDATA[<div><img src="https://imagens.ebc.com.br/CLYKPEnJXFGOAiWlrBLky98QU10=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695825766_3301e24922_o.jpg?itok=OgY59q3R" style="width: 100%;" /><div>Alíquota exata ainda não foi anunciada, mas será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dario Durigan.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://imagens.ebc.com.br/CLYKPEnJXFGOAiWlrBLky98QU10=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695825766_3301e24922_o.jpg?itok=OgY59q3R" style="width: 100%;" /><div>Alíquota exata ainda não foi anunciada, mas será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dario Durigan.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Agência Brasil]]></dc:creator>
+    <pubDate>Wed, 09 Dec 2026 11:40:09 +0000</pubDate>
+    <media:content medium="image" url="https://imagens.ebc.com.br/CLYKPEnJXFGOAiWlrBLky98QU10=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695825766_3301e24922_o.jpg?itok=OgY59q3R" />
+  </item>
   <item>
     <title><![CDATA[Governo quer corrigir distorções no IPTU de 722 mil imóveis do DF]]></title>
     <link>https://www.metropoles.com/distrito-federal/governo-quer-corrigir-distorcoes-no-iptu-de-722-mil-imoveis-do-df</link>
@@ -65,16 +75,6 @@
     <dc:creator><![CDATA[CBIC - Câmara Brasileira da Indústria da Construção]]></dc:creator>
     <pubDate>Thu, 03 Dec 2026 12:40:08 +0000</pubDate>
     <media:content medium="image" url="https://cbic.org.br/wp-content/uploads/2026/12/5568489696800fb8aa3fbk-e1796163340879.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[EXCLUSIVO: Mercado imobiliário de luxo em SP cresce 8,1% no terceiro trimestre, em meio a juros elevados]]></title>
-    <link>https://timesbrasil.com.br/brasil/exclusivo-mercado-imobiliario-de-luxo-em-sp-cresce-81-no-terceiro-trimestre-em-meio-a-juros-elevados/</link>
-    <guid isPermaLink="true">https://timesbrasil.com.br/brasil/exclusivo-mercado-imobiliario-de-luxo-em-sp-cresce-81-no-terceiro-trimestre-em-meio-a-juros-elevados/</guid>
-    <description><![CDATA[<div><img src="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/11/8b232c01-pib-de-sao-paulo-avanca-15-nos-primeiros-meses-de-2026.webp" style="width: 100%;" /><div>O mercado imobiliário de alto padrão de São Paulo movimentou R$ 3,85 bilhões no terceiro trimestre de 2026, alta nominal de 8,1% em relação ao mesmo</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/11/8b232c01-pib-de-sao-paulo-avanca-15-nos-primeiros-meses-de-2026.webp" style="width: 100%;" /><div>O mercado imobiliário de alto padrão de São Paulo movimentou R$ 3,85 bilhões no terceiro trimestre de 2026, alta nominal de 8,1% em relação ao mesmo</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Times Brasil | CNBC]]></dc:creator>
-    <pubDate>Wed, 02 Dec 2026 11:40:08 +0000</pubDate>
-    <media:content medium="image" url="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2026/11/8b232c01-pib-de-sao-paulo-avanca-15-nos-primeiros-meses-de-2026.webp" />
   </item>
 </channel>
 </rss>

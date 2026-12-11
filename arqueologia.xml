@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 11 Dec 2026 16:41:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 17:41:17 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Indígenas da Amazônia pré-colonial preparavam pães e usavam 'padaria subterrânea' para estocá-los]]></title>
     <link>https://agencia.fapesp.br/indigenas-da-amazonia-pre-colonial-preparavam-paes-e-usavam-padaria-subterranea-para-estoca-los/59803</link>
@@ -135,16 +135,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Sat, 05 Dec 2026 11:40:04 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-9.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Duas tumbas de realeza maia intocadas há 1.500 anos são achadas sob antigo palácio]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/duas-tumbas-de-realeza-maia-intocadas-ha-1-500-anos-sao-achadas-sob-antigo-palacio.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/duas-tumbas-de-realeza-maia-intocadas-ha-1-500-anos-sao-achadas-sob-antigo-palacio.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-7.jpg" style="width: 100%;" /><div>Câmaras subterrâneas na Guatemala abrigavam oferendas de jade, relevos em estuque vermelho e o comal mais antigo das terras baixas maias</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-7.jpg" style="width: 100%;" /><div>Câmaras subterrâneas na Guatemala abrigavam oferendas de jade, relevos em estuque vermelho e o comal mais antigo das terras baixas maias</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Fri, 04 Dec 2026 16:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-7.jpg" />
   </item>
 </channel>
 </rss>

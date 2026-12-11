@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alteracoes-climaticas.xml</link>
   <description><![CDATA[As notícias mais importantes de "alterações climáticas" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 11 Dec 2026 15:41:14 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 16:41:13 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Planeta supera 2°C de aquecimento em um mês pela primeira vez]]></title>
+    <link>https://40graus.com.br/aquecimento-global-recorde-novembro-2026/</link>
+    <guid isPermaLink="true">https://40graus.com.br/aquecimento-global-recorde-novembro-2026/</guid>
+    <description><![CDATA[<div><img src="https://40graus.com.br/wp-content/uploads/2026/12/aquecimento-global-sol-vegetacao-2026.webp" style="width: 100%;" /><div>Aquecimento global supera 2°C em novembro pela primeira vez. Copernicus aponta que 2026 pode ser o ano mais quente da história.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://40graus.com.br/wp-content/uploads/2026/12/aquecimento-global-sol-vegetacao-2026.webp" style="width: 100%;" /><div>Aquecimento global supera 2°C em novembro pela primeira vez. Copernicus aponta que 2026 pode ser o ano mais quente da história.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[40graus.com.br]]></dc:creator>
+    <pubDate>Fri, 11 Dec 2026 16:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://40graus.com.br/wp-content/uploads/2026/12/aquecimento-global-sol-vegetacao-2026.webp" />
+  </item>
   <item>
     <title><![CDATA[2027 deverá ser o ano mais quente da história, diz projeção]]></title>
     <link>https://www.faroldabahia.com.br/noticia/2027-devera-ser-o-ano-mais-quente-da-historia-diz-projecao</link>

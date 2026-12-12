@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 12 Dec 2026 16:40:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:40:31 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Arqueóloga indica possível tumba de Alexandre, o Grande]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologa-indica-possivel-tumba-de-alexandre-o-grande.phtml</link>
@@ -125,16 +125,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-05T074752.527.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Crânios achados sob anfiteatro romano na Espanha podem ser ligados às Guerras Púnicas]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/cranios-achados-sob-anfiteatro-romano-na-espanha-podem-ser-ligados-as-guerras-punicas.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/cranios-achados-sob-anfiteatro-romano-na-espanha-podem-ser-ligados-as-guerras-punicas.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-6-1.jpg" style="width: 100%;" /><div>Depósito contém restos mortais de quase 400 homens e 22 cavalos e pode preservar vestígios de um confronto entre romanos e cartagineses há mais de 2 mil anos</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-6-1.jpg" style="width: 100%;" /><div>Depósito contém restos mortais de quase 400 homens e 22 cavalos e pode preservar vestígios de um confronto entre romanos e cartagineses há mais de 2 mil anos</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Sat, 05 Dec 2026 16:40:31 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-6-1.jpg" />
   </item>
 </channel>
 </rss>

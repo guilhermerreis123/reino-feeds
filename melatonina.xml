@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/melatonina.xml</link>
   <description><![CDATA[As notícias mais importantes de "melatonina" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 12 Dec 2026 16:40:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:40:31 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Melatonina virou aliada do sono, mas o consumo exige cuidados]]></title>
     <link>https://contextonoticias.com.br/melatonina-virou-aliada-do-sono-mas-o-consumo-exige-cuidados/</link>
@@ -35,16 +35,6 @@
     <dc:creator><![CDATA[Jornal do comércio do ceará]]></dc:creator>
     <pubDate>Fri, 11 Dec 2026 11:40:03 +0000</pubDate>
     <media:content medium="image" url="https://jcce.com.br/wp-content/uploads/2026/12/Banco-de-imagens_Remedios.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Melatonina com exercício previnem perda óssea da menopausa]]></title>
-    <link>https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/melatonina-com-exercicio-previnem-perda-ossea-da-menopausa/</link>
-    <guid isPermaLink="true">https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/melatonina-com-exercicio-previnem-perda-ossea-da-menopausa/</guid>
-    <description><![CDATA[<div><img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/01142630/fonte-01a22aa3-0ef0-77e6-afd3-11e987e4d29f.jpg" style="width: 100%;" /><div>Estudo da UFSCar encontrou aumento de 60% na concentração de cálcio e maior resistência óssea em ratas</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/01142630/fonte-01a22aa3-0ef0-77e6-afd3-11e987e4d29f.jpg" style="width: 100%;" /><div>Estudo da UFSCar encontrou aumento de 60% na concentração de cálcio e maior resistência óssea em ratas</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Jornal de Brasília]]></dc:creator>
-    <pubDate>Sat, 05 Dec 2026 16:40:31 +0000</pubDate>
-    <media:content medium="image" url="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/01142630/fonte-01a22aa3-0ef0-77e6-afd3-11e987e4d29f.jpg" />
   </item>
 </channel>
 </rss>

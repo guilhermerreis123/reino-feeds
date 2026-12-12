@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alteracoes-climaticas.xml</link>
   <description><![CDATA[As notícias mais importantes de "alterações climáticas" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 12 Dec 2026 16:40:54 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 17:40:31 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Mudanças climáticas intensificaram tempestades que geraram tornados no Paraná, diz estudo]]></title>
     <link>https://tropicalfm99.com.br/noticia/mudancas-climaticas-intensificaram-tempestades-que-geraram-tornados-no-parana-diz-estudo</link>
@@ -115,16 +115,6 @@
     <dc:creator><![CDATA[Rádio Cidade 99.7 FM]]></dc:creator>
     <pubDate>Sun, 06 Dec 2026 16:40:06 +0000</pubDate>
     
-  </item>
-  <item>
-    <title><![CDATA[El Niño mais intenso da história preocupa ONU]]></title>
-    <link>https://correiodopovo-al.com.br/noticia/2026/12/03/el-nino-mais-intenso-da-historia-preocupa-onu</link>
-    <guid isPermaLink="true">https://correiodopovo-al.com.br/noticia/2026/12/03/el-nino-mais-intenso-da-historia-preocupa-onu</guid>
-    <description><![CDATA[<div><img src="https://correiodopovoal-cms.nyc3.digitaloceanspaces.com/uploads/a6b34d4c89e2b89f445c9cf1a25ac611.jpg" style="width: 100%;" /><div>El Niño mais intenso da história preocupa ONU</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://correiodopovoal-cms.nyc3.digitaloceanspaces.com/uploads/a6b34d4c89e2b89f445c9cf1a25ac611.jpg" style="width: 100%;" /><div>El Niño mais intenso da história preocupa ONU</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Correio do Povo Penedo]]></dc:creator>
-    <pubDate>Sat, 05 Dec 2026 16:40:31 +0000</pubDate>
-    <media:content medium="image" url="https://correiodopovoal-cms.nyc3.digitaloceanspaces.com/uploads/a6b34d4c89e2b89f445c9cf1a25ac611.jpg" />
   </item>
 </channel>
 </rss>

@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 13 Dec 2026 10:40:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 11:40:48 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Imposto sobre LCI pode criar novo obstáculo para quem planeja comprar um imóvel]]></title>
+    <link>https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</link>
+    <guid isPermaLink="true">https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</guid>
+    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Segundo o Citi, a medida pode elevar os juros do financiamento imobiliário e prejudicar as construtoras</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Segundo o Citi, a medida pode elevar os juros do financiamento imobiliário e prejudicar as construtoras</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Estadão]]></dc:creator>
+    <pubDate>Sun, 13 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" />
+  </item>
   <item>
     <title><![CDATA[Poupança do crédito imobiliário tem retirada líquida recorde de R$ 10,9 bilhões em novembro]]></title>
     <link>https://portas.com.br/noticias/poupanca-imobiliaria-retirada-recorde-novembro-2026/</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[Bem Paraná]]></dc:creator>
     <pubDate>Sun, 06 Dec 2026 16:40:06 +0000</pubDate>
     <media:content medium="image" url="https://www.bemparana.com.br/wp-content/uploads/2026/12/6f2.jpg?v=1796344326" />
-  </item>
-  <item>
-    <title><![CDATA[Mercado imobiliário de Sorocaba cresce, mas custos pressionam preços]]></title>
-    <link>https://sorocaba.com.br/sorocaba-hoje/mercado-imobiliario-de-sorocaba-cresce-mas-custos-pressionam-precos</link>
-    <guid isPermaLink="true">https://sorocaba.com.br/sorocaba-hoje/mercado-imobiliario-de-sorocaba-cresce-mas-custos-pressionam-precos</guid>
-    <description><![CDATA[<div><img src="https://supabase.pandahub.com.br/storage/v1/object/public/sorocaba-noticias/2026/12/mercado-imobiliario-de-sorocaba-cresce-mas-custos-pressionam-precos.webp" style="width: 100%;" /><div>Programa Minha Casa, Minha Vida impulsiona vendas, mas valorizaÃ§Ã£o de terrenos e falta de mÃ£o de obra elevam custos</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://supabase.pandahub.com.br/storage/v1/object/public/sorocaba-noticias/2026/12/mercado-imobiliario-de-sorocaba-cresce-mas-custos-pressionam-precos.webp" style="width: 100%;" /><div>Programa Minha Casa, Minha Vida impulsiona vendas, mas valorizaÃ§Ã£o de terrenos e falta de mÃ£o de obra elevam custos</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Portal Sorocaba.com]]></dc:creator>
-    <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://supabase.pandahub.com.br/storage/v1/object/public/sorocaba-noticias/2026/12/mercado-imobiliario-de-sorocaba-cresce-mas-custos-pressionam-precos.webp" />
   </item>
 </channel>
 </rss>

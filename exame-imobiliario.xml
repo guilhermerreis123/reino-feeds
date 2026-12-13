@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/exame-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:exame.com imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 13 Dec 2026 10:40:44 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 11:40:48 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Antiga sede da Semp Toshiba é descontaminada e deve virar Minha Casa, Minha Vida]]></title>
     <link>https://exame.com/mercado-imobiliario/antiga-sede-da-semp-toshiba-e-descontaminada-e-deve-virar-minha-casa-minha-vida/</link>
@@ -15,16 +15,6 @@
     <dc:creator><![CDATA[Exame]]></dc:creator>
     <pubDate>Mon, 07 Dec 2026 11:40:04 +0000</pubDate>
     <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/11/Semp-Toshiba-Imagem.png" />
-  </item>
-  <item>
-    <title><![CDATA[Mata Maravilha: torres de 80 andares vão bancar projeto de R$ 5 bi no Porto do Rio]]></title>
-    <link>https://exame.com/mercado-imobiliario/mata-maravilha-torres-de-80-andares-vao-bancar-projeto-de-r-5-bi-no-porto-do-rio/</link>
-    <guid isPermaLink="true">https://exame.com/mercado-imobiliario/mata-maravilha-torres-de-80-andares-vao-bancar-projeto-de-r-5-bi-no-porto-do-rio/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" style="width: 100%;" /><div>Mata Maravilha, da Autonomy Capital, quer restaurar o Moinho Fluminense e erguer moradias, hotel e escritórios em 500 mil metros quadrados na Gamboa</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" style="width: 100%;" /><div>Mata Maravilha, da Autonomy Capital, quer restaurar o Moinho Fluminense e erguer moradias, hotel e escritórios em 500 mil metros quadrados na Gamboa</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Sun, 06 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/Moinho-Fluminense.png" />
   </item>
 </channel>
 </rss>

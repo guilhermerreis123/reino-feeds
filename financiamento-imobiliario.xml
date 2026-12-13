@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 13 Dec 2026 15:40:35 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 17:40:59 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta]]></title>
+    <link>https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/</link>
+    <guid isPermaLink="true">https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/</guid>
+    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2021/09/IMG_9161site.jpg" style="width: 100%;" /><div>Congresso trocou o IOF por IR de 5% sobre novas emissões; Abrainc estima juro 0,7 ponto maior e 1,4 milhão de famílias fora do crédito</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2021/09/IMG_9161site.jpg" style="width: 100%;" /><div>Congresso trocou o IOF por IR de 5% sobre novas emissões; Abrainc estima juro 0,7 ponto maior e 1,4 milhão de famílias fora do crédito</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Exame]]></dc:creator>
+    <pubDate>Sun, 13 Dec 2026 17:40:05 +0000</pubDate>
+    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2021/09/IMG_9161site.jpg" />
+  </item>
   <item>
     <title><![CDATA[Imposto sobre LCI pode criar novo obstáculo para quem planeja comprar um imóvel]]></title>
     <link>https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[Brasil Inovador]]></dc:creator>
     <pubDate>Mon, 07 Dec 2026 11:40:04 +0000</pubDate>
     <media:content medium="image" url="https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Financiamento de imóveis usados ganha força em Curitiba]]></title>
-    <link>https://www.bemparana.com.br/noticias/economia/financiamento-de-imoveis-usados-ganha-forca-na-capital/</link>
-    <guid isPermaLink="true">https://www.bemparana.com.br/noticias/economia/financiamento-de-imoveis-usados-ganha-forca-na-capital/</guid>
-    <description><![CDATA[<div><img src="https://www.bemparana.com.br/wp-content/uploads/2026/12/6f2.jpg?v=1796344326" style="width: 100%;" /><div>O financiamento de imóveis usados registra os melhores resultados dos últimos quatro anos em Curitiba. Embalado, principalmente, pelo aumento no acesso ao</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.bemparana.com.br/wp-content/uploads/2026/12/6f2.jpg?v=1796344326" style="width: 100%;" /><div>O financiamento de imóveis usados registra os melhores resultados dos últimos quatro anos em Curitiba. Embalado, principalmente, pelo aumento no acesso ao</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Bem Paraná]]></dc:creator>
-    <pubDate>Sun, 06 Dec 2026 16:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://www.bemparana.com.br/wp-content/uploads/2026/12/6f2.jpg?v=1796344326" />
   </item>
 </channel>
 </rss>

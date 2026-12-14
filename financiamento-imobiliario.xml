@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:40:57 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:41:12 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Governo estuda derrubar teto de 12% nos juros do crédito imobiliário com recursos da poupança]]></title>
+    <link>https://oglobo.globo.com/economia/noticia/2026/12/14/governo-estuda-derrubar-teto-de-12percent-nos-juros-do-credito-imobiliario-com-recursos-da-poupanca.ghtml</link>
+    <guid isPermaLink="true">https://oglobo.globo.com/economia/noticia/2026/12/14/governo-estuda-derrubar-teto-de-12percent-nos-juros-do-credito-imobiliario-com-recursos-da-poupanca.ghtml</guid>
+    <description><![CDATA[<div><img src="https://s2-oglobo.glbimg.com/wKu3yJLO43HbkVhSFGIOOPJCs0U=/7794x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/k/y/blNS7oQ4WbvuyCnPFHkA/108347701-ec-rio-de-janeiro-rj-03-09-2024-pib-do-brasil-cresce-14-no-ultimo-trimestre-puxado-por-se.jpg" style="width: 100%;" /><div>Bancos dizem que limite é impraticável com a Selic em 13,75%; construtoras são contra e propõem adiar em um ano a transição para o novo modelo, que vale integralmente a partir de janeiro</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://s2-oglobo.glbimg.com/wKu3yJLO43HbkVhSFGIOOPJCs0U=/7794x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/k/y/blNS7oQ4WbvuyCnPFHkA/108347701-ec-rio-de-janeiro-rj-03-09-2024-pib-do-brasil-cresce-14-no-ultimo-trimestre-puxado-por-se.jpg" style="width: 100%;" /><div>Bancos dizem que limite é impraticável com a Selic em 13,75%; construtoras são contra e propõem adiar em um ano a transição para o novo modelo, que vale integralmente a partir de janeiro</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[O GLOBO]]></dc:creator>
+    <pubDate>Mon, 14 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://s2-oglobo.glbimg.com/wKu3yJLO43HbkVhSFGIOOPJCs0U=/7794x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/k/y/blNS7oQ4WbvuyCnPFHkA/108347701-ec-rio-de-janeiro-rj-03-09-2024-pib-do-brasil-cresce-14-no-ultimo-trimestre-puxado-por-se.jpg" />
+  </item>
   <item>
     <title><![CDATA[LCI perde isenção em 2027 e pode deixar a parcela do imóvel mais cara; veja a conta]]></title>
     <link>https://exame.com/mercado-imobiliario/com-ir-de-5-na-lci-financiar-imovel-de-r-375-mil-pode-exigir-renda-de-r-128-mil/</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[portas.com.br]]></dc:creator>
     <pubDate>Tue, 08 Dec 2026 11:40:13 +0000</pubDate>
     <media:content medium="image" url="https://uploads.portas.com.br/2026/12/social-bcbsbcaio-acquestaistock-331100-1.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Orçamento do FGTS de R$ 144,5 bilhões desafia planejamento do crédito imobiliário]]></title>
-    <link>https://brasilinovador.com.br/orcamento-do-fgts-de-r-1445-bilhoes-para-2027-projeta-sustentacao-da-habitacao-popular-e-desafia-planejamento-do-credito-imobiliario/</link>
-    <guid isPermaLink="true">https://brasilinovador.com.br/orcamento-do-fgts-de-r-1445-bilhoes-para-2027-projeta-sustentacao-da-habitacao-popular-e-desafia-planejamento-do-credito-imobiliario/</guid>
-    <description><![CDATA[<div><img src="https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg" style="width: 100%;" /><div>O Conselho Curador do Fundo de Garantia do Tempo de Serviço (FGTS) deliberou a destinação de R$ 144,5 bilhões para a área de habitação em 2027, segundo</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg" style="width: 100%;" /><div>O Conselho Curador do Fundo de Garantia do Tempo de Serviço (FGTS) deliberou a destinação de R$ 144,5 bilhões para a área de habitação em 2027, segundo</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Brasil Inovador]]></dc:creator>
-    <pubDate>Mon, 07 Dec 2026 11:40:04 +0000</pubDate>
-    <media:content medium="image" url="https://brasilinovador.com.br/wp-content/uploads/2026/09/brasil-inovador-11.jpg" />
   </item>
 </channel>
 </rss>

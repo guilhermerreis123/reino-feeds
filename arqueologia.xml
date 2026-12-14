@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 14 Dec 2026 16:41:21 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 17:41:28 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos coloniais]]></title>
     <link>https://jornal.usp.br/ciencias/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/</link>
@@ -115,16 +115,6 @@
     <dc:creator><![CDATA[Globo]]></dc:creator>
     <pubDate>Tue, 08 Dec 2026 11:40:13 +0000</pubDate>
     <media:content medium="image" url="https://s2-galileu.glbimg.com/i6szX_zJKBHxRXmlvC83B2S2HOQ=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/f/G/HgHo5UT2yvesn15kyP3Q/zadar-uni-punta-archeology-discovery-underwater-1.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[Arqueólogos encontram armadura de ferro de 2.200 anos no mausoléu do primeiro imperador chinês]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologos-encontram-armadura-de-ferro-de-2-200-anos-no-mausoleu-do-primeiro-imperador-chines.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologos-encontram-armadura-de-ferro-de-2-200-anos-no-mausoleu-do-primeiro-imperador-chines.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-40.png" style="width: 100%;" /><div>Couraça com centenas de escamas metálicas foi identificada em tumba chinesa e pode ser o exemplar mais antigo do tipo já encontrado na região</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-40.png" style="width: 100%;" /><div>Couraça com centenas de escamas metálicas foi identificada em tumba chinesa e pode ser o exemplar mais antigo do tipo já encontrado na região</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Mon, 07 Dec 2026 16:40:05 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-40.png" />
   </item>
 </channel>
 </rss>

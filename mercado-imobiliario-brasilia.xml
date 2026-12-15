@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario-brasilia.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário brasília" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 15 Dec 2026 11:40:52 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 12:43:53 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Terracap licita 103 imóveis na sexta-feira (18)]]></title>
     <link>https://www.dfsoberano.com.br/noticia/14617/brasilia/terracap/terracap-licita-103-imoveis-na-sexta-feira-18.html</link>
@@ -75,16 +75,6 @@
     <dc:creator><![CDATA[Agência Brasil]]></dc:creator>
     <pubDate>Wed, 09 Dec 2026 11:40:09 +0000</pubDate>
     <media:content medium="image" url="https://imagens.ebc.com.br/CLYKPEnJXFGOAiWlrBLky98QU10=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/07/55695825766_3301e24922_o.jpg?itok=OgY59q3R" />
-  </item>
-  <item>
-    <title><![CDATA[Governo quer corrigir distorções no IPTU de 722 mil imóveis do DF]]></title>
-    <link>https://www.metropoles.com/distrito-federal/governo-quer-corrigir-distorcoes-no-iptu-de-722-mil-imoveis-do-df</link>
-    <guid isPermaLink="true">https://www.metropoles.com/distrito-federal/governo-quer-corrigir-distorcoes-no-iptu-de-722-mil-imoveis-do-df</guid>
-    <description><![CDATA[<div><img src="https://i.metroimg.com/YXY14uIs_8QXizKJ0PbVV8eTJwfbUcm7g2mLBLbWTJ0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/screenshot_782-1.png" style="width: 100%;" /><div>Segundo estudo da Secretaria Executiva da Receita do DF, imóveis vizinhos com as mesmas características pagam valores diferentes no IPTU</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://i.metroimg.com/YXY14uIs_8QXizKJ0PbVV8eTJwfbUcm7g2mLBLbWTJ0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/screenshot_782-1.png" style="width: 100%;" /><div>Segundo estudo da Secretaria Executiva da Receita do DF, imóveis vizinhos com as mesmas características pagam valores diferentes no IPTU</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Metrópoles]]></dc:creator>
-    <pubDate>Tue, 08 Dec 2026 11:40:13 +0000</pubDate>
-    <media:content medium="image" url="https://i.metroimg.com/YXY14uIs_8QXizKJ0PbVV8eTJwfbUcm7g2mLBLbWTJ0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/04/screenshot_782-1.png" />
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/estadao-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:estadao.com.br imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 16 Dec 2026 11:40:45 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 12:40:39 +0000</lastBuildDate>
   <item>
     <title><![CDATA[IR de 5% sobre LCIs e LCAs: tudo o que você precisa saber sobre a proposta aprovada no Congresso]]></title>
     <link>https://www.estadao.com.br/einvestidor/onde-investir/ir-de-5-sobre-lcis-e-lcas-tudo-o-que-voce-precisa-saber-sobre-a-proposta-aprovada-na-camara/</link>
@@ -25,16 +25,6 @@
     <dc:creator><![CDATA[Estadão]]></dc:creator>
     <pubDate>Sun, 13 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/4LQEMHZDJJMEXN57QV74PHBWLU.png?quality=80&amp;auth=4bfdd7c0384db81b341b38be43d6f4c3484a7beb9cbb9efe95d0776d5ef9ccfc&amp;width=1200&amp;height=630&amp;smart=true" />
-  </item>
-  <item>
-    <title><![CDATA[Imposto sobre LCI pode criar novo obstáculo para quem planeja comprar um imóvel]]></title>
-    <link>https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</link>
-    <guid isPermaLink="true">https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</guid>
-    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Segundo o Citi, a medida pode elevar os juros do financiamento imobiliário e prejudicar as construtoras</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Segundo o Citi, a medida pode elevar os juros do financiamento imobiliário e prejudicar as construtoras</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Estadão]]></dc:creator>
-    <pubDate>Wed, 09 Dec 2026 11:40:09 +0000</pubDate>
-    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" />
   </item>
 </channel>
 </rss>

@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 17 Dec 2026 15:41:47 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 16:41:10 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Minha Casa, Minha Vida deve ter até R$ 195 bilhões em 2027, diz ministro]]></title>
+    <link>https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/</link>
+    <guid isPermaLink="true">https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/</guid>
+    <description><![CDATA[<div><img src="https://uploads.portas.com.br/2026/12/Minha-Casa-Minha-Vida-deve-ter-ate-R-195-bilhoes-em-2027-diz-ministro-scaled.jpg" style="width: 100%;" /><div>Estimativa inclui recursos de financiamento e depende da aprovação do Orçamento; governo discute também pedido de adiamento de novas regras de crédito</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://uploads.portas.com.br/2026/12/Minha-Casa-Minha-Vida-deve-ter-ate-R-195-bilhoes-em-2027-diz-ministro-scaled.jpg" style="width: 100%;" /><div>Estimativa inclui recursos de financiamento e depende da aprovação do Orçamento; governo discute também pedido de adiamento de novas regras de crédito</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[portas.com.br]]></dc:creator>
+    <pubDate>Thu, 17 Dec 2026 16:40:03 +0000</pubDate>
+    <media:content medium="image" url="https://uploads.portas.com.br/2026/12/Minha-Casa-Minha-Vida-deve-ter-ate-R-195-bilhoes-em-2027-diz-ministro-scaled.jpg" />
+  </item>
   <item>
     <title><![CDATA[CMN pode adiar novas regras do crédito imobiliário por um ano, dizem fontes]]></title>
     <link>https://portas.com.br/noticias/cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes/</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[Paraíba Business]]></dc:creator>
     <pubDate>Fri, 11 Dec 2026 11:40:03 +0000</pubDate>
     <media:content medium="image" url="https://paraibabusiness.com.br/atual/wp-content/uploads/2026/04/image-12.png" />
-  </item>
-  <item>
-    <title><![CDATA[Minha Casa, Minha Vida: Abrainc discute nova faixa para imóveis de até R$ 1,4 milhão]]></title>
-    <link>https://www.infomoney.com.br/business/minha-casa-minha-vida-abrainc-discute-nova-faixa-para-imoveis-de-ate-r-14-milhao/</link>
-    <guid isPermaLink="true">https://www.infomoney.com.br/business/minha-casa-minha-vida-abrainc-discute-nova-faixa-para-imoveis-de-ate-r-14-milhao/</guid>
-    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=1170%2C700&amp;quality=70&amp;strip=all" style="width: 100%;" /><div>Entidade avalia utilização de recursos do Fundo Social do Pré-Sal para ampliar crédito à classe média sem comprometer orçamento do FGTS</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=1170%2C700&amp;quality=70&amp;strip=all" style="width: 100%;" /><div>Entidade avalia utilização de recursos do Fundo Social do Pré-Sal para ampliar crédito à classe média sem comprometer orçamento do FGTS</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
-    <pubDate>Thu, 10 Dec 2026 16:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2025/04/53804115232_02913618b5_o.jpg?fit=1170%2C700&amp;quality=70&amp;strip=all" />
   </item>
 </channel>
 </rss>

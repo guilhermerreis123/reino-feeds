@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/infomoney-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:infomoney.com.br imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 18 Dec 2026 10:40:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:40:55 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[MCMV: Conselho do FGTS aprova corte de juros e ampliação de limites de financiamento]]></title>
+    <link>https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/</link>
+    <guid isPermaLink="true">https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/</guid>
+    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-15T192625Z_1_LYNXMPEL3E0ZJ_RTROPTP_4_BRAZIL-HOUSING.jpg" style="width: 100%;" /><div>Os novos limites dos valores dos imóveis tiveram reajuste médio de 7%, com teto máximo de R$ 290 mil</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-15T192625Z_1_LYNXMPEL3E0ZJ_RTROPTP_4_BRAZIL-HOUSING.jpg" style="width: 100%;" /><div>Os novos limites dos valores dos imóveis tiveram reajuste médio de 7%, com teto máximo de R$ 290 mil</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
+    <pubDate>Fri, 18 Dec 2026 11:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-15T192625Z_1_LYNXMPEL3E0ZJ_RTROPTP_4_BRAZIL-HOUSING.jpg" />
+  </item>
   <item>
     <title><![CDATA[Taxação causará corrida a títulos isentos e crédito mais caro, dizem especialistas]]></title>
     <link>https://www.infomoney.com.br/onde-investir/taxacao-causara-corrida-a-titulos-isentos-e-credito-mais-caro-dizem-especialistas/</link>
@@ -25,16 +35,6 @@
     <dc:creator><![CDATA[InfoMoney]]></dc:creator>
     <pubDate>Sat, 12 Dec 2026 11:40:03 +0000</pubDate>
     <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2026/01/towfiqu-barbhuiya-nApaSgkzaxg-unsplash.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Fim dos isentos? Como ficam LCI, LCA e outros títulos com novo IR de 5%]]></title>
-    <link>https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/</link>
-    <guid isPermaLink="true">https://www.infomoney.com.br/onde-investir/fim-dos-isentos-como-ficam-lci-lca-e-outros-titulos-com-novo-ir-de-5/</guid>
-    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2026/03/3167.jpg" style="width: 100%;" /><div>Projeto aprovado pela Câmara cobra 5% de IR de pessoas físicas em novas emissões a partir de 2027; títulos emitidos até dezembro, LCDs, debêntures incentivadas e aplicações de FIIs e Fiagros ficam de fora</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2026/03/3167.jpg" style="width: 100%;" /><div>Projeto aprovado pela Câmara cobra 5% de IR de pessoas físicas em novas emissões a partir de 2027; títulos emitidos até dezembro, LCDs, debêntures incentivadas e aplicações de FIIs e Fiagros ficam de fora</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
-    <pubDate>Fri, 11 Dec 2026 11:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2026/03/3167.jpg" />
   </item>
 </channel>
 </rss>

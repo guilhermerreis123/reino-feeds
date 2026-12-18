@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 18 Dec 2026 10:40:55 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 11:40:55 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Minha Casa, Minha Vida terá juros menores e imóveis de até R$ 290 mil nas Faixas 1 e 2]]></title>
+    <link>https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/</link>
+    <guid isPermaLink="true">https://portas.com.br/noticias/minha-casa-minha-vida-novos-juros-tetos/</guid>
+    <description><![CDATA[<div><img src="https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png" style="width: 100%;" /><div>Conselho Curador do FGTS aprova redução dos juros nas modalidades Faixa 3 e Classe Média e amplia os limites de preços dos imóveis nas Faixas 1 e 2; simulações mostram que famílias poderão financiar R$ 15 mil ou R$ 28 mil a mais</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png" style="width: 100%;" /><div>Conselho Curador do FGTS aprova redução dos juros nas modalidades Faixa 3 e Classe Média e amplia os limites de preços dos imóveis nas Faixas 1 e 2; simulações mostram que famílias poderão financiar R$ 15 mil ou R$ 28 mil a mais</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[portas.com.br]]></dc:creator>
+    <pubDate>Fri, 18 Dec 2026 11:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://uploads.portas.com.br/2026/12/Modelo-corte-foto-Portas-2-1.png" />
+  </item>
   <item>
     <title><![CDATA[Minha Casa, Minha Vida deve ter até R$ 195 bilhões em 2027, diz ministro]]></title>
     <link>https://portas.com.br/noticias/minha-casa-minha-vida-deve-ter-ate-r-195-bilhoes-em-2027-diz-ministro/</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[CNN Brasil]]></dc:creator>
     <pubDate>Fri, 11 Dec 2026 16:40:06 +0000</pubDate>
     <media:content medium="image" url="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/18024_5F429516B64A5538-6.jpg?w=1200&amp;h=630&amp;crop=1" />
-  </item>
-  <item>
-    <title><![CDATA[Poupança imobiliária perde R$ 10,9 bilhões em novembro e registra pior resultado em 32 anos]]></title>
-    <link>https://paraibabusiness.com.br/poupanca-imobiliaria-perde-r-109-bilhoes-em-novembro-e-registra-pior-resultado-em-32-anos/</link>
-    <guid isPermaLink="true">https://paraibabusiness.com.br/poupanca-imobiliaria-perde-r-109-bilhoes-em-novembro-e-registra-pior-resultado-em-32-anos/</guid>
-    <description><![CDATA[<div><img src="https://paraibabusiness.com.br/atual/wp-content/uploads/2026/04/image-12.png" style="width: 100%;" /><div>Saques lÃ­quidos do SBPE somaram R$ 71,7 bilhÃµes de janeiro a novembro, terceiro maior volume para o perÃ­odo desde 1995. ReduÃ§Ã£o dos depÃ³sitos aumenta a pressÃ£o por novas fontes de financiamento habitacional</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://paraibabusiness.com.br/atual/wp-content/uploads/2026/04/image-12.png" style="width: 100%;" /><div>Saques lÃ­quidos do SBPE somaram R$ 71,7 bilhÃµes de janeiro a novembro, terceiro maior volume para o perÃ­odo desde 1995. ReduÃ§Ã£o dos depÃ³sitos aumenta a pressÃ£o por novas fontes de financiamento habitacional</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Paraíba Business]]></dc:creator>
-    <pubDate>Fri, 11 Dec 2026 11:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://paraibabusiness.com.br/atual/wp-content/uploads/2026/04/image-12.png" />
   </item>
 </channel>
 </rss>

@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 19 Dec 2026 10:40:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 11:40:52 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas]]></title>
+    <link>https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/</link>
+    <guid isPermaLink="true">https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/</guid>
+    <description><![CDATA[<div><img src="https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg" style="width: 100%;" /><div>As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg" style="width: 100%;" /><div>As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Money Times]]></dc:creator>
+    <pubDate>Sat, 19 Dec 2026 11:40:05 +0000</pubDate>
+    <media:content medium="image" url="https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg" />
+  </item>
   <item>
     <title><![CDATA[Minha Casa, Minha Vida reduz juro e sobe teto de financiamento; veja ações que ganham]]></title>
     <link>https://www.infomoney.com.br/mercados/minha-casa-minha-vida-reduz-juro-e-sobe-teto-de-financiamento-veja-acoes-que-ganham/</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[portas.com.br]]></dc:creator>
     <pubDate>Sat, 12 Dec 2026 16:40:06 +0000</pubDate>
     <media:content medium="image" url="https://uploads.portas.com.br/2026/12/social-alfribeiro-istock-331463.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Distratos imobiliários crescem no Brasil com juros, crédito restrito e atrasos]]></title>
-    <link>https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/distratos-imobiliarios-crescem-no-brasil-com-juros-credito-restrito-e-atrasos-1.ghtml</link>
-    <guid isPermaLink="true">https://oglobo.globo.com/patrocinado/pulse-brand/noticia/2026/12/11/distratos-imobiliarios-crescem-no-brasil-com-juros-credito-restrito-e-atrasos-1.ghtml</guid>
-    <description><![CDATA[<div><img src="https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg" style="width: 100%;" /><div>Dificuldades na aprovação do financiamento bancário, comprometimento da renda familiar e descumprimento de contratos pelas construtoras impulsionam rescisões imobiliárias. Dependendo do motivo, comprador pode ter direito à devolução integral dos valores pagos, multas e indenizações</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg" style="width: 100%;" /><div>Dificuldades na aprovação do financiamento bancário, comprometimento da renda familiar e descumprimento de contratos pelas construtoras impulsionam rescisões imobiliárias. Dependendo do motivo, comprador pode ter direito à devolução integral dos valores pagos, multas e indenizações</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[O GLOBO]]></dc:creator>
-    <pubDate>Sat, 12 Dec 2026 11:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg" />
   </item>
 </channel>
 </rss>

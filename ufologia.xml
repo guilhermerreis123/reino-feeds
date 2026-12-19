@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/ufologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "ufologia OR ufo OR óvni" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 19 Dec 2026 10:40:56 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 11:40:52 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Rio de Janeiro: O que o Observatório VEGA filmou?]]></title>
     <link>https://jundiagora.com.br/rio-de-janeiro-2/</link>
@@ -45,16 +45,6 @@
     <dc:creator><![CDATA[Rondoniaovivo.com]]></dc:creator>
     <pubDate>Sun, 13 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://rondoniaovivo.com/imagensNoticias/caparoaovivo.png" />
-  </item>
-  <item>
-    <title><![CDATA[Nono lote do PURSUE traz 81 arquivos sobre OVNIs, incluindo relato sobre suposto corpo alienígena]]></title>
-    <link>https://vigilia.com.br/pursue-nono-lote-81-arquivos-ovnis-minot/</link>
-    <guid isPermaLink="true">https://vigilia.com.br/pursue-nono-lote-81-arquivos-ovnis-minot/</guid>
-    <description><![CDATA[<div><img src="https://vigilia.com.br/wp-content/uploads/2026/12/featured-pursue-lote9.jpg" style="width: 100%;" /><div>O nono lote do PURSUE reúne documentos da onda de OVNIs de 1952, relatos da aviação e um e-mail de 2006 que reproduz uma alegação sobre um suposto corpo alienígena perto de Minot.</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://vigilia.com.br/wp-content/uploads/2026/12/featured-pursue-lote9.jpg" style="width: 100%;" /><div>O nono lote do PURSUE reúne documentos da onda de OVNIs de 1952, relatos da aviação e um e-mail de 2006 que reproduz uma alegação sobre um suposto corpo alienígena perto de Minot.</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Portal Vigília]]></dc:creator>
-    <pubDate>Sat, 12 Dec 2026 11:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://vigilia.com.br/wp-content/uploads/2026/12/featured-pursue-lote9.jpg" />
   </item>
 </channel>
 </rss>

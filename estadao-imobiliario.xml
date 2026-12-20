@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/estadao-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:estadao.com.br imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 20 Dec 2026 10:40:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:40:41 +0000</lastBuildDate>
   <item>
     <title><![CDATA[IR de 5% sobre LCIs e LCAs: tudo o que você precisa saber sobre a proposta aprovada no Congresso]]></title>
     <link>https://www.estadao.com.br/einvestidor/onde-investir/ir-de-5-sobre-lcis-e-lcas-tudo-o-que-voce-precisa-saber-sobre-a-proposta-aprovada-na-camara/</link>
@@ -15,16 +15,6 @@
     <dc:creator><![CDATA[Estadão]]></dc:creator>
     <pubDate>Wed, 16 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/ZRVVVZV2CRL47NRYK3DTHOI4E4.png?quality=80&amp;auth=64d65a02a0b5380d9eb694c8b1a34d3be1b2587d69e8d4afba480d4f49a06630&amp;width=1200&amp;height=630&amp;smart=true" />
-  </item>
-  <item>
-    <title><![CDATA[Fundos imobiliários e Fiagros terão rendimentos tributados? Câmara aprova proposta]]></title>
-    <link>https://www.estadao.com.br/einvestidor/financas-pessoais/fundos-imobiliarios-e-fiagros-terao-rendimentos-tributados-camara-aprova-proposta/</link>
-    <guid isPermaLink="true">https://www.estadao.com.br/einvestidor/financas-pessoais/fundos-imobiliarios-e-fiagros-terao-rendimentos-tributados-camara-aprova-proposta/</guid>
-    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/4LQEMHZDJJMEXN57QV74PHBWLU.png?quality=80&amp;auth=4bfdd7c0384db81b341b38be43d6f4c3484a7beb9cbb9efe95d0776d5ef9ccfc&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Texto aprovado prevê alíquota de 5% de Imposto de Renda sobre os rendimentos desses investimentos, equiparando a tributação à de LCIs e LCAs</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/4LQEMHZDJJMEXN57QV74PHBWLU.png?quality=80&amp;auth=4bfdd7c0384db81b341b38be43d6f4c3484a7beb9cbb9efe95d0776d5ef9ccfc&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Texto aprovado prevê alíquota de 5% de Imposto de Renda sobre os rendimentos desses investimentos, equiparando a tributação à de LCIs e LCAs</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Estadão]]></dc:creator>
-    <pubDate>Sun, 13 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/4LQEMHZDJJMEXN57QV74PHBWLU.png?quality=80&amp;auth=4bfdd7c0384db81b341b38be43d6f4c3484a7beb9cbb9efe95d0776d5ef9ccfc&amp;width=1200&amp;height=630&amp;smart=true" />
   </item>
 </channel>
 </rss>

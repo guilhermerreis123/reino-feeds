@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sun, 20 Dec 2026 10:40:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:40:41 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Conselho do FGTS aprova redução de juros no Minha Casa, Minha Vida]]></title>
+    <link>https://www.poder360.com.br/poder-economia/conselho-do-fgts-aprova-reducao-de-juros-no-minha-casa-minha-vida/</link>
+    <guid isPermaLink="true">https://www.poder360.com.br/poder-economia/conselho-do-fgts-aprova-reducao-de-juros-no-minha-casa-minha-vida/</guid>
+    <description><![CDATA[<div><img src="https://static.poder360.com.br/uploads/2026/09/minha-casa-minha-vida-1200x675.jpg" style="width: 100%;" /><div>Taxa passará de 10% a 9% ao ano para famílias de subfaixa da Faixa 4 do programa. Leia no Poder360.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://static.poder360.com.br/uploads/2026/09/minha-casa-minha-vida-1200x675.jpg" style="width: 100%;" /><div>Taxa passará de 10% a 9% ao ano para famílias de subfaixa da Faixa 4 do programa. Leia no Poder360.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Poder360]]></dc:creator>
+    <pubDate>Sun, 20 Dec 2026 11:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://static.poder360.com.br/uploads/2026/09/minha-casa-minha-vida-1200x675.jpg" />
+  </item>
   <item>
     <title><![CDATA[Minha Casa, Minha Vida: entenda como ficam financiamento e juros]]></title>
     <link>https://www.atribunarj.com.br/materia/minha-casa-minha-vida-entenda-como-ficam-financiamento-e-juros</link>
@@ -125,16 +135,6 @@
     <dc:creator><![CDATA[Exame]]></dc:creator>
     <pubDate>Sun, 13 Dec 2026 17:40:05 +0000</pubDate>
     <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2021/09/IMG_9161site.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Imposto sobre LCI pode criar novo obstáculo para quem planeja comprar um imóvel]]></title>
-    <link>https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</link>
-    <guid isPermaLink="true">https://www.estadao.com.br/einvestidor/financas-pessoais/imposto-sobre-lci-pode-criar-novo-obstaculo-para-quem-planeja-comprar-um-imovel/</guid>
-    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Segundo o Citi, a medida pode elevar os juros do financiamento imobiliário e prejudicar as construtoras</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Segundo o Citi, a medida pode elevar os juros do financiamento imobiliário e prejudicar as construtoras</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Estadão]]></dc:creator>
-    <pubDate>Sun, 13 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/JN4RL5LZ6VJ7JL2HXVITGRXW4Q.jpg?quality=80&amp;auth=06f04da0bc5ba7807e9ef1343a9bfb1775b257d412902a2cc207848076e44f9e&amp;width=1200&amp;height=630&amp;smart=true" />
   </item>
 </channel>
 </rss>

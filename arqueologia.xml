@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 21 Dec 2026 15:41:03 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:43:06 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Lápide perdida há 110 anos reaparece e cita Mestre das Leis e quatro gerações de mulheres]]></title>
+    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/lapide-perdida-ha-110-anos-reaparece-e-cita-mestre-das-leis-e-quatro-geracoes-de-mulheres.phtml</link>
+    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/lapide-perdida-ha-110-anos-reaparece-e-cita-mestre-das-leis-e-quatro-geracoes-de-mulheres.phtml</guid>
+    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-16.jpg" style="width: 100%;" /><div>Estela em aramaico achada na Romênia registra quatro gerações de mulheres e sugere uma comunidade de mercadores no Mar Negro</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-16.jpg" style="width: 100%;" /><div>Estela em aramaico achada na Romênia registra quatro gerações de mulheres e sugere uma comunidade de mercadores no Mar Negro</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
+    <pubDate>Mon, 21 Dec 2026 16:41:59 +0000</pubDate>
+    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-16.jpg" />
+  </item>
   <item>
     <title><![CDATA[Restos de cidade da Idade do Bronze são encontrados submersos no Mediterrâneo]]></title>
     <link>https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/restos-de-cidade-da-idade-do-bronze-sao-encontrados-submersos-no-mediterraneo.ghtml</link>
@@ -115,16 +125,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Tue, 15 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-84.png" />
-  </item>
-  <item>
-    <title><![CDATA[Pão-de-índio preservado por quase 800 anos na Amazônia desafia mitos coloniais]]></title>
-    <link>https://jornal.usp.br/ciencias/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/</link>
-    <guid isPermaLink="true">https://jornal.usp.br/ciencias/pao-de-indio-preservado-por-quase-800-anos-na-amazonia-desafia-mitos-coloniais/</guid>
-    <description><![CDATA[<div><img src="https://jornal.usp.br/wp-content/uploads/2026/12/20261211_pao-de-indio.jpg" style="width: 100%;" /><div>Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13; achado ilumina debates atuais sobre soberania alimentar e desmatamento</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://jornal.usp.br/wp-content/uploads/2026/12/20261211_pao-de-indio.jpg" style="width: 100%;" /><div>Análise de vestígios arqueológicos mostra que povos amazônicos dominavam técnicas de fermentação e estocagem sob o solo no século 13; achado ilumina debates atuais sobre soberania alimentar e desmatamento</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Jornal da USP]]></dc:creator>
-    <pubDate>Mon, 14 Dec 2026 16:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://jornal.usp.br/wp-content/uploads/2026/12/20261211_pao-de-indio.jpg" />
   </item>
 </channel>
 </rss>

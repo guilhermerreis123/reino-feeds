@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 22 Dec 2026 15:41:30 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 16:41:11 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros]]></title>
+    <link>https://www.itatiaia.com.br/economia/negocios/minha-casa-minha-vida-em-2027-o-que-muda-nos-limites-dos-imoveis-e-nas-taxas-de-juros/</link>
+    <guid isPermaLink="true">https://www.itatiaia.com.br/economia/negocios/minha-casa-minha-vida-em-2027-o-que-muda-nos-limites-dos-imoveis-e-nas-taxas-de-juros/</guid>
+    <description><![CDATA[<div><img src="https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/Minha-Casa-Minha-Vida-em-2027.jpg?resize=1280%2C720&amp;w=1280&amp;h=720&amp;quality=75&amp;crop=1" style="width: 100%;" /><div>Novas regras ampliam o teto do valor dos imóveis nas Faixas 1 e 2 e reduzem os juros do financiamento habitacional para parte das famílias das Faixas 3 e 4.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/Minha-Casa-Minha-Vida-em-2027.jpg?resize=1280%2C720&amp;w=1280&amp;h=720&amp;quality=75&amp;crop=1" style="width: 100%;" /><div>Novas regras ampliam o teto do valor dos imóveis nas Faixas 1 e 2 e reduzem os juros do financiamento habitacional para parte das famílias das Faixas 3 e 4.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Rádio Itatiaia]]></dc:creator>
+    <pubDate>Tue, 22 Dec 2026 16:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/Minha-Casa-Minha-Vida-em-2027.jpg?resize=1280%2C720&amp;w=1280&amp;h=720&amp;quality=75&amp;crop=1" />
+  </item>
   <item>
     <title><![CDATA[Conselho do FGTS reduz juros do Minha Casa, Minha Vida e aumenta teto de valor para imóveis]]></title>
     <link>https://g1.globo.com/economia/noticia/2026/12/17/conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-e-aumenta-teto-de-valor-para-imoveis.ghtml</link>
@@ -95,16 +105,6 @@
     <dc:creator><![CDATA[GO In Foco]]></dc:creator>
     <pubDate>Wed, 16 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://goinfoco.com.br/wp-content/uploads/2026/12/Banco-Itay-1.webp" />
-  </item>
-  <item>
-    <title><![CDATA[Exclusivo: CMN pode votar nesta semana adiamento de novas regras de financiamento imobiliário, dizem fontes]]></title>
-    <link>https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml</link>
-    <guid isPermaLink="true">https://valor.globo.com/financas/noticia/2026/12/14/exclusivo-cmn-pode-votar-nesta-semana-adiamento-de-novas-regras-de-financiamento-imobiliario-dizem-fontes.ghtml</guid>
-    <description><![CDATA[<div><img src="https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png" style="width: 100%;" /><div>Segundo o Valor apurou, o Banco Central é favorável à medida</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png" style="width: 100%;" /><div>Segundo o Valor apurou, o Banco Central é favorável à medida</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Valor Econômico]]></dc:creator>
-    <pubDate>Tue, 15 Dec 2026 16:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png" />
   </item>
 </channel>
 </rss>

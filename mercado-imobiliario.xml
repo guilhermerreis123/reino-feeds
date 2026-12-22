@@ -5,7 +5,16 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 22 Dec 2026 10:41:05 +0000</lastBuildDate>
-
+  <lastBuildDate>Tue, 22 Dec 2026 11:41:16 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[FGTS corta juro das faixas 3 e 4 do MCMV e eleva teto do imóvel para R$ 290 mil]]></title>
+    <link>https://exame.com/mercado-imobiliario/fgts-corta-juro-das-faixas-3-e-4-do-mcmv-e-eleva-teto-do-imovel-para-r-290-mil/</link>
+    <guid isPermaLink="true">https://exame.com/mercado-imobiliario/fgts-corta-juro-das-faixas-3-e-4-do-mcmv-e-eleva-teto-do-imovel-para-r-290-mil/</guid>
+    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2020/05/mrv-crise-coronavirus-2.jpg" style="width: 100%;" /><div>Pelas contas do Santander, poder de compra da classe média melhora até 10%; Cury e Direcional estão entre as construtoras mais beneficiadas</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2020/05/mrv-crise-coronavirus-2.jpg" style="width: 100%;" /><div>Pelas contas do Santander, poder de compra da classe média melhora até 10%; Cury e Direcional estão entre as construtoras mais beneficiadas</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Exame]]></dc:creator>
+    <pubDate>Tue, 22 Dec 2026 11:40:05 +0000</pubDate>
+    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2020/05/mrv-crise-coronavirus-2.jpg" />
+  </item>
 </channel>
 </rss>

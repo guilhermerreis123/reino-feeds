@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alagamento.xml</link>
   <description><![CDATA[As notícias mais importantes de "alagamento" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 23 Dec 2026 17:41:55 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 18:41:38 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Tempestades após calor colocam São Paulo em atenção para alagamentos]]></title>
     <link>https://www.cnnbrasil.com.br/nacional/sudeste/sp/tempestades-apos-calor-colocam-sao-paulo-em-atencao-para-alagamentos/</link>
@@ -95,16 +95,6 @@
     <dc:creator><![CDATA[Instagram]]></dc:creator>
     <pubDate>Thu, 17 Dec 2026 11:40:22 +0000</pubDate>
     
-  </item>
-  <item>
-    <title><![CDATA[Chuva mantém SP em atenção para alagamentos; 11 pontos estão intransitáveis]]></title>
-    <link>https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-mantem-sp-em-atencao-para-alagamentos-11-pontos-estao-intransitaveis/</link>
-    <guid isPermaLink="true">https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-mantem-sp-em-atencao-para-alagamentos-11-pontos-estao-intransitaveis/</guid>
-    <description><![CDATA[<div><img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/chuvas-sp-5.png?w=1200&amp;h=630&amp;crop=1" style="width: 100%;" /><div>CGE registra 21 pontos de alagamento na capital; Inmet prevê tempestades, ventos de até 60 km/h e possibilidade de granizo na próxima quinta-feira (17)</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/chuvas-sp-5.png?w=1200&amp;h=630&amp;crop=1" style="width: 100%;" /><div>CGE registra 21 pontos de alagamento na capital; Inmet prevê tempestades, ventos de até 60 km/h e possibilidade de granizo na próxima quinta-feira (17)</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[CNN Brasil]]></dc:creator>
-    <pubDate>Wed, 16 Dec 2026 17:40:08 +0000</pubDate>
-    <media:content medium="image" url="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/chuvas-sp-5.png?w=1200&amp;h=630&amp;crop=1" />
   </item>
 </channel>
 </rss>

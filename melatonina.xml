@@ -5,7 +5,16 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/melatonina.xml</link>
   <description><![CDATA[As notícias mais importantes de "melatonina" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 23 Dec 2026 10:40:45 +0000</lastBuildDate>
-
+  <lastBuildDate>Wed, 23 Dec 2026 11:41:15 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Melatonina em crianças com insônia antecipa o início do sono]]></title>
+    <link>https://portal.afya.com.br/pediatria/melatonina-em-criancas-com-insonia-antecipa-o-inicio-do-sono</link>
+    <guid isPermaLink="true">https://portal.afya.com.br/pediatria/melatonina-em-criancas-com-insonia-antecipa-o-inicio-do-sono</guid>
+    <description><![CDATA[<div><img src="https://uploads.production.portal.marketing.afya.systems/wp-content/uploads/2022/02/25111505/insonia_criancas.jpg" style="width: 100%;" /><div>Metanálise de estudos com placebo reúne dados de tolerabilidade, limites da evidência e segurança em longo prazo da melatonina em crianças escolares.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://uploads.production.portal.marketing.afya.systems/wp-content/uploads/2022/02/25111505/insonia_criancas.jpg" style="width: 100%;" /><div>Metanálise de estudos com placebo reúne dados de tolerabilidade, limites da evidência e segurança em longo prazo da melatonina em crianças escolares.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Afya | Home]]></dc:creator>
+    <pubDate>Wed, 23 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://uploads.production.portal.marketing.afya.systems/wp-content/uploads/2022/02/25111505/insonia_criancas.jpg" />
+  </item>
 </channel>
 </rss>

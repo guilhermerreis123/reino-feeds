@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 23 Dec 2026 10:40:45 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 11:41:15 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Grandes bancos privados miram o Minha Casa, Minha Vida]]></title>
+    <link>https://jcam.com.br/noticias/grandes-bancos-privados-miram-o-minha-casa-minha-vida/</link>
+    <guid isPermaLink="true">https://jcam.com.br/noticias/grandes-bancos-privados-miram-o-minha-casa-minha-vida/</guid>
+    <description><![CDATA[<div><img src="https://jcam.com.br/wp-content/uploads/2026/12/apartamentos-em-manaus-foto-joao-viana-semcom.webp" style="width: 100%;" /><div>O Minha Casa, Minha Vida (MCMV), maior programa habitacional do País, começa a atrair os grandes bancos privados. O Itaú Unibanco confirmou que vai oferecer</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://jcam.com.br/wp-content/uploads/2026/12/apartamentos-em-manaus-foto-joao-viana-semcom.webp" style="width: 100%;" /><div>O Minha Casa, Minha Vida (MCMV), maior programa habitacional do País, começa a atrair os grandes bancos privados. O Itaú Unibanco confirmou que vai oferecer</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Jornal do Commercio do Amazonas]]></dc:creator>
+    <pubDate>Wed, 23 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://jcam.com.br/wp-content/uploads/2026/12/apartamentos-em-manaus-foto-joao-viana-semcom.webp" />
+  </item>
   <item>
     <title><![CDATA[Minha Casa, Minha Vida em 2027: o que muda nos limites dos imóveis e nas taxas de juros]]></title>
     <link>https://www.itatiaia.com.br/economia/negocios/minha-casa-minha-vida-em-2027-o-que-muda-nos-limites-dos-imoveis-e-nas-taxas-de-juros/</link>
@@ -95,16 +105,6 @@
     <dc:creator><![CDATA[portas.com.br]]></dc:creator>
     <pubDate>Wed, 16 Dec 2026 17:40:08 +0000</pubDate>
     <media:content medium="image" url="https://uploads.portas.com.br/2026/12/social-cmn-pode-adiar-novas-regras-do-credito-imobiliario-por-um-ano-dizem-fontes-331649.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Itaú anuncia entrada no Minha Casa, Minha Vida e amplia opções de financiamento imobiliário]]></title>
-    <link>https://goinfoco.com.br/itau-anuncia-entrada-no-minha-casa-minha-vida-e-amplia-opcoes-de-financiamento-imobiliario/</link>
-    <guid isPermaLink="true">https://goinfoco.com.br/itau-anuncia-entrada-no-minha-casa-minha-vida-e-amplia-opcoes-de-financiamento-imobiliario/</guid>
-    <description><![CDATA[<div><img src="https://goinfoco.com.br/wp-content/uploads/2026/12/Banco-Itay-1.webp" style="width: 100%;" /><div>Banco privado atenderá famílias com renda mensal de até R$ 9,6 mil pela Faixa 3 e de até R$ 12 mil pela modalidade Pró-Cotista. O Itaú Unibanco confirmou</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://goinfoco.com.br/wp-content/uploads/2026/12/Banco-Itay-1.webp" style="width: 100%;" /><div>Banco privado atenderá famílias com renda mensal de até R$ 9,6 mil pela Faixa 3 e de até R$ 12 mil pela modalidade Pró-Cotista. O Itaú Unibanco confirmou</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[GO In Foco]]></dc:creator>
-    <pubDate>Wed, 16 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://goinfoco.com.br/wp-content/uploads/2026/12/Banco-Itay-1.webp" />
   </item>
 </channel>
 </rss>

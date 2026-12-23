@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 23 Dec 2026 10:40:45 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 11:41:15 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Leque de faraó com penas de avestruz preservadas é exposto ao público pela 1ª vez]]></title>
+    <link>https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/leque-de-farao-com-penas-de-avestruz-preservadas-e-exposto-ao-publico-pela-1a-vez.ghtml</link>
+    <guid isPermaLink="true">https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/leque-de-farao-com-penas-de-avestruz-preservadas-e-exposto-ao-publico-pela-1a-vez.ghtml</guid>
+    <description><![CDATA[<div><img src="https://s2-galileu.glbimg.com/5c9H0CGJ-yjqsvhfH1avx3sNCvk=/960x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/s/2/U8c8OlRoajGCZAWWxvFw/d2.jpeg" style="width: 100%;" /><div>Peça de mais de 3 mil anos, retirada da tumba do jovem governante em 1922, passou por um processo de conservação que durou um ano antes de integrar as galerias do Grande Museu Egípcio</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://s2-galileu.glbimg.com/5c9H0CGJ-yjqsvhfH1avx3sNCvk=/960x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/s/2/U8c8OlRoajGCZAWWxvFw/d2.jpeg" style="width: 100%;" /><div>Peça de mais de 3 mil anos, retirada da tumba do jovem governante em 1922, passou por um processo de conservação que durou um ano antes de integrar as galerias do Grande Museu Egípcio</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Globo]]></dc:creator>
+    <pubDate>Wed, 23 Dec 2026 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://s2-galileu.glbimg.com/5c9H0CGJ-yjqsvhfH1avx3sNCvk=/960x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/s/2/U8c8OlRoajGCZAWWxvFw/d2.jpeg" />
+  </item>
   <item>
     <title><![CDATA[Mosaico colossal achado na escola onde Aristóteles ensinou Alexandre, o Grande]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/mosaico-colossal-achado-na-escola-onde-aristoteles-ensinou-alexandre-o-grande.phtml</link>
@@ -105,16 +115,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Thu, 17 Dec 2026 11:40:22 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-83.png" />
-  </item>
-  <item>
-    <title><![CDATA[Urnas funerárias tupi-guarani são encontradas em MG]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/urnas-funerarias-tupi-guarani-sao-encontradas-em-mg.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/urnas-funerarias-tupi-guarani-sao-encontradas-em-mg.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Urnas-tupi-guarani.jpg" style="width: 100%;" /><div>Urnas encontradas em Conceição dos Ouros revelam dimensão ritualística e entendimento sobre a morte na cultura Tupi-Guarani</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Urnas-tupi-guarani.jpg" style="width: 100%;" /><div>Urnas encontradas em Conceição dos Ouros revelam dimensão ritualística e entendimento sobre a morte na cultura Tupi-Guarani</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Wed, 16 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Urnas-tupi-guarani.jpg" />
   </item>
 </channel>
 </rss>

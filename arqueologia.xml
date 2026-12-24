@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 24 Dec 2026 11:40:49 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:41:04 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Raro leque de Tutancâmon com penas de avestruz é exposto pela 1ª vez no Egito]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/raro-leque-de-tutancamon-com-penas-de-avestruz-e-exposto-pela-1a-vez-no-egito.phtml</link>
@@ -115,16 +115,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Thu, 17 Dec 2026 16:40:03 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-17T084626.274.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Assentamento de 3 mil anos é encontrado submerso na costa do Mediterrâneo]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/assentamento-de-3-mil-anos-e-encontrado-submerso-na-costa-do-mediterraneo.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/assentamento-de-3-mil-anos-e-encontrado-submerso-na-costa-do-mediterraneo.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-83.png" style="width: 100%;" /><div>Pesquisas na costa de Israel revelaram estruturas, possíveis sepultamentos e âncoras de uma antiga comunidade marítima</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-83.png" style="width: 100%;" /><div>Pesquisas na costa de Israel revelaram estruturas, possíveis sepultamentos e âncoras de uma antiga comunidade marítima</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Thu, 17 Dec 2026 11:40:22 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-83.png" />
   </item>
 </channel>
 </rss>

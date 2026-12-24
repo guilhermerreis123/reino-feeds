@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/pandemia.xml</link>
   <description><![CDATA[As notícias mais importantes de "pandemia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 24 Dec 2026 10:40:45 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 11:40:49 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[China tem primeiros casos de coronavírus Mers em uma década e comunica OMS]]></title>
+    <link>https://www.uol.com.br/vivabem/noticias/redacao/2026/12/22/coronavirus-mers-ressurge-na-china-apos-11-anos-ha-risco-de-nova-pandemia.ghtm</link>
+    <guid isPermaLink="true">https://www.uol.com.br/vivabem/noticias/redacao/2026/12/22/coronavirus-mers-ressurge-na-china-apos-11-anos-ha-risco-de-nova-pandemia.ghtm</guid>
+    <description><![CDATA[<div><img src="https://conteudo.imguol.com.br/c/noticias/4a/2026/12/22/mers-cov-pertence-a-mesma-familia-de-virus-do-agente-causador-da-covid-19-1797964487734_v2_615x300.jpg" style="width: 100%;" /><div>Três casos de infecção pelo coronavírus Mers-CoV, um deles fatal, foram confirmados na China. As autoridades sanitárias ainda não conseguiram identificar como os pacientes contraíram o vírus.O que se sabeChina voltou a registrar casos de Mers após mais</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://conteudo.imguol.com.br/c/noticias/4a/2026/12/22/mers-cov-pertence-a-mesma-familia-de-virus-do-agente-causador-da-covid-19-1797964487734_v2_615x300.jpg" style="width: 100%;" /><div>Três casos de infecção pelo coronavírus Mers-CoV, um deles fatal, foram confirmados na China. As autoridades sanitárias ainda não conseguiram identificar como os pacientes contraíram o vírus.O que se sabeChina voltou a registrar casos de Mers após mais</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[UOL]]></dc:creator>
+    <pubDate>Thu, 24 Dec 2026 11:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://conteudo.imguol.com.br/c/noticias/4a/2026/12/22/mers-cov-pertence-a-mesma-familia-de-virus-do-agente-causador-da-covid-19-1797964487734_v2_615x300.jpg" />
+  </item>
   <item>
     <title><![CDATA[Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz]]></title>
     <link>https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz</link>

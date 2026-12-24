@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 24 Dec 2026 15:41:27 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 16:41:05 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Este crânio de 7 mil anos pode ter sido troféu para antigos humanos]]></title>
+    <link>https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/cranio-de-7-mil-anos-pode-ter-sido-trofeu-para-antigos-humanos.ghtml</link>
+    <guid isPermaLink="true">https://revistagalileu.globo.com/ciencia/arqueologia/noticia/2026/12/cranio-de-7-mil-anos-pode-ter-sido-trofeu-para-antigos-humanos.ghtml</guid>
+    <description><![CDATA[<div><img src="https://s2-galileu.glbimg.com/1e9-dyC6a3bsGb2aPuX0oxelnAg=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/5/W/hjenAKSw6QbCX0NA2skw/a-7000-year-old-skull.jpg" style="width: 100%;" /><div>Análises identificaram marcas de golpes e cortes que sugerem a remoção cuidadosa do couro cabeludo de um indivíduo que viveu no Mesolítico, na atual Alemanha</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://s2-galileu.glbimg.com/1e9-dyC6a3bsGb2aPuX0oxelnAg=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/5/W/hjenAKSw6QbCX0NA2skw/a-7000-year-old-skull.jpg" style="width: 100%;" /><div>Análises identificaram marcas de golpes e cortes que sugerem a remoção cuidadosa do couro cabeludo de um indivíduo que viveu no Mesolítico, na atual Alemanha</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Globo]]></dc:creator>
+    <pubDate>Thu, 24 Dec 2026 16:40:05 +0000</pubDate>
+    <media:content medium="image" url="https://s2-galileu.glbimg.com/1e9-dyC6a3bsGb2aPuX0oxelnAg=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_fde5cd494fb04473a83fa5fd57ad4542/internal_photos/bs/2026/5/W/hjenAKSw6QbCX0NA2skw/a-7000-year-old-skull.jpg" />
+  </item>
   <item>
     <title><![CDATA[Raro leque de Tutancâmon com penas de avestruz é exposto pela 1ª vez no Egito]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/raro-leque-de-tutancamon-com-penas-de-avestruz-e-exposto-pela-1a-vez-no-egito.phtml</link>
@@ -105,16 +115,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Fri, 18 Dec 2026 16:40:04 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Antigos-peruanos-podem-ter-feito-parede-para-se-barrar-o-El-Nino-ha-3.500-anos.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Mistério de 160 anos é resolvido após descoberta de canal em Jerusalém]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/misterio-de-160-anos-e-resolvido-apos-descoberta-de-canal-em-jerusalem.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/misterio-de-160-anos-e-resolvido-apos-descoberta-de-canal-em-jerusalem.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-17T084626.274.jpg" style="width: 100%;" /><div>Estrutura construída durante o período do Primeiro Templo era utilizada para captar a água da chuva que escorria pelo vale central e transportá-la em direção ao sul</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-17T084626.274.jpg" style="width: 100%;" /><div>Estrutura construída durante o período do Primeiro Templo era utilizada para captar a água da chuva que escorria pelo vale central e transportá-la em direção ao sul</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Thu, 17 Dec 2026 16:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Design-sem-nome-2026-12-17T084626.274.jpg" />
   </item>
 </channel>
 </rss>

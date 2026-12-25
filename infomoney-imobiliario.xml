@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/infomoney-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:infomoney.com.br imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 25 Dec 2026 11:40:47 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:40:48 +0000</lastBuildDate>
   <item>
     <title><![CDATA[FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta]]></title>
     <link>https://www.infomoney.com.br/onde-investir/fiis-batem-recorde-de-compras-em-mercado-imobiliario-aquecido-diz-cbre/</link>
@@ -35,16 +35,6 @@
     <dc:creator><![CDATA[InfoMoney]]></dc:creator>
     <pubDate>Sat, 19 Dec 2026 11:40:05 +0000</pubDate>
     <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2022/10/cury-e1695159465733.jpeg?fit=800%2C496&amp;quality=70&amp;strip=all" />
-  </item>
-  <item>
-    <title><![CDATA[MCMV: Conselho do FGTS aprova corte de juros e ampliação de limites de financiamento]]></title>
-    <link>https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/</link>
-    <guid isPermaLink="true">https://www.infomoney.com.br/minhas-financas/mcmv-conselho-do-fgts-aprova-corte-de-juros-e-ampliacao-de-limites-de-financiamento/</guid>
-    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-15T192625Z_1_LYNXMPEL3E0ZJ_RTROPTP_4_BRAZIL-HOUSING.jpg" style="width: 100%;" /><div>Os novos limites dos valores dos imóveis tiveram reajuste médio de 7%, com teto máximo de R$ 290 mil</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-15T192625Z_1_LYNXMPEL3E0ZJ_RTROPTP_4_BRAZIL-HOUSING.jpg" style="width: 100%;" /><div>Os novos limites dos valores dos imóveis tiveram reajuste médio de 7%, com teto máximo de R$ 290 mil</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
-    <pubDate>Fri, 18 Dec 2026 11:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-15T192625Z_1_LYNXMPEL3E0ZJ_RTROPTP_4_BRAZIL-HOUSING.jpg" />
   </item>
 </channel>
 </rss>

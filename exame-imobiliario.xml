@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/exame-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:exame.com imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 25 Dec 2026 10:42:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 11:40:47 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[3 em cada 10 pessoas consideram mudar de casa pelo clima no Brasil, diz pesquisa]]></title>
+    <link>https://exame.com/esg/3-em-cada-10-pessoas-consideram-mudar-de-casa-pelo-clima-no-brasil-diz-pesquisa/</link>
+    <guid isPermaLink="true">https://exame.com/esg/3-em-cada-10-pessoas-consideram-mudar-de-casa-pelo-clima-no-brasil-diz-pesquisa/</guid>
+    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" style="width: 100%;" /><div>Brasília lidera a intenção de mudança por causa do clima entre as oito capitais pesquisadas pela Loft</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" style="width: 100%;" /><div>Brasília lidera a intenção de mudança por causa do clima entre as oito capitais pesquisadas pela Loft</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Exame]]></dc:creator>
+    <pubDate>Fri, 25 Dec 2026 11:40:04 +0000</pubDate>
+    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" />
+  </item>
   <item>
     <title><![CDATA[FGTS reduz juros do Minha Casa, Minha Vida para classe média]]></title>
     <link>https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/</link>

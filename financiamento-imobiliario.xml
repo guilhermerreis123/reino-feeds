@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 26 Dec 2026 10:43:06 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 11:40:42 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos]]></title>
+    <link>https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/</link>
+    <guid isPermaLink="true">https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/</guid>
+    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg?fit=640%2C853&amp;quality=70&amp;strip=all" style="width: 100%;" /><div>Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg?fit=640%2C853&amp;quality=70&amp;strip=all" style="width: 100%;" /><div>Com estoque recorde e vendas mais fracas na classe média, comprador ganha poder de barganha; financiamento, porém, deve continuar caro</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
+    <pubDate>Sat, 26 Dec 2026 11:40:10 +0000</pubDate>
+    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg?fit=640%2C853&amp;quality=70&amp;strip=all" />
+  </item>
   <item>
     <title><![CDATA[Governo oficializa R$ 144,5 bilhões do FGTS para financiar habitação em 2027]]></title>
     <link>https://www.brasil247.com/economia/governo-oficializa-r-1445-bilhoes-do-fgts-para-financiar-habitacao-em-2027/</link>
@@ -95,16 +105,6 @@
     <dc:creator><![CDATA[A Tribuna RJ]]></dc:creator>
     <pubDate>Sat, 19 Dec 2026 16:40:03 +0000</pubDate>
     <media:content medium="image" url="https://cdn.atribunarj.com.br/images/2026/12/18/foto-agência-brasil---juros-irão-dimunuir-para-a-faixa-3-18-12-2026-09-30-13-ichak.webp" />
-  </item>
-  <item>
-    <title><![CDATA[Juro menor e teto maior no Minha Casa, Minha Vida dão fôlego a construtoras; bancos apontam as favoritas]]></title>
-    <link>https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/</link>
-    <guid isPermaLink="true">https://www.moneytimes.com.br/juro-menor-e-teto-maior-no-minha-casa-minha-vida-dao-folego-a-construtoras-bancos-apontam-as-favoritas/</guid>
-    <description><![CDATA[<div><img src="https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg" style="width: 100%;" /><div>As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg" style="width: 100%;" /><div>As mudanças no Minha Casa, Minha Vida (MCMV) aprovadas nesta quinta-feira (17) devem ajudar as vendas das construtoras de baixa renda, segundo o Itaú BBA</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Money Times]]></dc:creator>
-    <pubDate>Sat, 19 Dec 2026 11:40:05 +0000</pubDate>
-    <media:content medium="image" url="https://www.moneytimes.com.br/uploads/2026/12/ai-insights-i6qxmoejmai6.jpg" />
   </item>
 </channel>
 </rss>

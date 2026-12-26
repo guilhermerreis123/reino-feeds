@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/arqueologia.xml</link>
   <description><![CDATA[As notícias mais importantes de "arqueologia" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 26 Dec 2026 15:41:19 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 16:40:28 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Erupção há 1.500 anos preservou túmulos de pedra raros no Japão]]></title>
+    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/erupcao-ha-1-500-anos-preservou-tumulos-de-pedra-raros-no-japao.phtml</link>
+    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/erupcao-ha-1-500-anos-preservou-tumulos-de-pedra-raros-no-japao.phtml</guid>
+    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/japao-10.jpg" style="width: 100%;" /><div>Quatro sepulturas quadradas do Período Kofun foram soterradas em pedras-pome pelo Monte Haruna em Shibukawa e preservaram cerâmicas, armas e restos humanos</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/japao-10.jpg" style="width: 100%;" /><div>Quatro sepulturas quadradas do Período Kofun foram soterradas em pedras-pome pelo Monte Haruna em Shibukawa e preservaram cerâmicas, armas e restos humanos</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
+    <pubDate>Sat, 26 Dec 2026 16:40:04 +0000</pubDate>
+    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/japao-10.jpg" />
+  </item>
   <item>
     <title><![CDATA[Forja da Idade do Ferro virou templo romano com oferendas em forma de olhos na França]]></title>
     <link>https://aventurasnahistoria.com.br/noticias/arqueologia/forja-da-idade-do-ferro-virou-templo-romano-com-oferendas-em-forma-de-olhos-na-franca.phtml</link>
@@ -105,16 +115,6 @@
     <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
     <pubDate>Sun, 20 Dec 2026 11:40:07 +0000</pubDate>
     <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Modelo-AH-1280_720-8-3.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Arqueólogos descobrem cidade de 5.500 anos com 100 moradias na Rússia]]></title>
-    <link>https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologos-descobrem-cidade-de-5-500-anos-com-100-moradias-na-russia.phtml</link>
-    <guid isPermaLink="true">https://aventurasnahistoria.com.br/noticias/arqueologia/arqueologos-descobrem-cidade-de-5-500-anos-com-100-moradias-na-russia.phtml</guid>
-    <description><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-16.jpeg" style="width: 100%;" /><div>Escavações na Rússia revelaram cerca de 100 moradias, milhares de fragmentos de cerâmica e possíveis fichas de contagem pré-históricas</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-16.jpeg" style="width: 100%;" /><div>Escavações na Rússia revelaram cerca de 100 moradias, milhares de fragmentos de cerâmica e possíveis fichas de contagem pré-históricas</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Aventuras na História]]></dc:creator>
-    <pubDate>Sat, 19 Dec 2026 16:40:03 +0000</pubDate>
-    <media:content medium="image" url="https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/Italian-Carabinieri-Press-OfficeAFP-16.jpeg" />
   </item>
 </channel>
 </rss>

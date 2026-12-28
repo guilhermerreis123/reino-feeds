@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alagamento.xml</link>
   <description><![CDATA[As notícias mais importantes de "alagamento" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Mon, 28 Dec 2026 10:40:55 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 11:40:52 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Após nuvem prateleira, temporal com morte e alagamentos, RS deve ter mais chuva neste sábado]]></title>
     <link>https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/26/rs-deve-ter-mais-chuva-neste-sabado.ghtml</link>
@@ -75,16 +75,6 @@
     <dc:creator><![CDATA[G1]]></dc:creator>
     <pubDate>Mon, 21 Dec 2026 16:41:59 +0000</pubDate>
     <media:content medium="image" url="https://s2-g1.glbimg.com/55ZzDn4ls6V3R9M5aoutOBpQXqM=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/f/d/qqq2EHRDy5nH2wW2kmYA/fotojet-2026-12-16t105157.748.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Chuva causa mais de 50 alagamentos em SP; zona leste é a mais afetada]]></title>
-    <link>https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-causa-mais-de-50-alagamentos-em-sp-zona-leste-e-a-mais-afetada/</link>
-    <guid isPermaLink="true">https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-causa-mais-de-50-alagamentos-em-sp-zona-leste-e-a-mais-afetada/</guid>
-    <description><![CDATA[<div><img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/alagamentojardimhelena.jpg?w=611&amp;h=403&amp;crop=1" style="width: 100%;" /><div>São Miguel Paulista está em alerta máximo; Marginal Tietê tem iminência de transbordamento</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/alagamentojardimhelena.jpg?w=611&amp;h=403&amp;crop=1" style="width: 100%;" /><div>São Miguel Paulista está em alerta máximo; Marginal Tietê tem iminência de transbordamento</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[CNN Brasil]]></dc:creator>
-    <pubDate>Mon, 21 Dec 2026 11:40:02 +0000</pubDate>
-    <media:content medium="image" url="https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/alagamentojardimhelena.jpg?w=611&amp;h=403&amp;crop=1" />
   </item>
 </channel>
 </rss>

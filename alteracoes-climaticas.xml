@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/alteracoes-climaticas.xml</link>
   <description><![CDATA[As notícias mais importantes de "alterações climáticas" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 29 Dec 2026 15:41:36 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 16:40:50 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Calor ‘severo’ afetará mais de 720 cidades durante virada do Ano Novo]]></title>
+    <link>https://roraimaemtempo.com.br/cidades/calor-severo-afetara-mais-de-720-cidades-durante-virada-do-ano-novo/</link>
+    <guid isPermaLink="true">https://roraimaemtempo.com.br/cidades/calor-severo-afetara-mais-de-720-cidades-durante-virada-do-ano-novo/</guid>
+    <description><![CDATA[<div><img src="https://roraimaemtempo.com.br/wp-content/uploads/2025/03/27bbff13-35f5-4589-8c43-682f28055da5-e1742208992549.jpeg" style="width: 100%;" /><div>O ministro da Saúde Alexadre Padilha afirmou, que a previsão é de que 720 municípios brasileiros estarão em situação “extrema” de calor</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://roraimaemtempo.com.br/wp-content/uploads/2025/03/27bbff13-35f5-4589-8c43-682f28055da5-e1742208992549.jpeg" style="width: 100%;" /><div>O ministro da Saúde Alexadre Padilha afirmou, que a previsão é de que 720 municípios brasileiros estarão em situação “extrema” de calor</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Roraima em Tempo]]></dc:creator>
+    <pubDate>Tue, 29 Dec 2026 16:40:09 +0000</pubDate>
+    <media:content medium="image" url="https://roraimaemtempo.com.br/wp-content/uploads/2025/03/27bbff13-35f5-4589-8c43-682f28055da5-e1742208992549.jpeg" />
+  </item>
   <item>
     <title><![CDATA[País terá 953 municípios em alerta para excesso de calor nesta semana]]></title>
     <link>https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pais-tera-953-municipios-em-alerta-para-excesso-de-calor-nesta-semana</link>
@@ -25,16 +35,6 @@
     <dc:creator><![CDATA[InfoMoney]]></dc:creator>
     <pubDate>Sun, 27 Dec 2026 16:40:07 +0000</pubDate>
     <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2026/08/el-nino-pacifico-clima02-01.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[Com rios secos e florestas em chamas, Amapá enfrenta os limites da resposta pública ao El Niño]]></title>
-    <link>https://infoamazonia.org/2026/12/22/com-rios-secos-e-florestas-em-chamas-amapa-enfrenta-os-limites-da-resposta-publica-ao-el-nino/</link>
-    <guid isPermaLink="true">https://infoamazonia.org/2026/12/22/com-rios-secos-e-florestas-em-chamas-amapa-enfrenta-os-limites-da-resposta-publica-ao-el-nino/</guid>
-    <description><![CDATA[<div><img src="https://infoamazonia.org/wp-content/uploads/2026/12/reportagem_wide__6.webp" style="width: 100%;" /><div>Estado bateu recorde histórico de focos de calor e teve situação de emergência reconhecida nos 16 municípios; no Bailique, moradores relatam dificuldades de acesso à água e à assistência, enquanto incêndios destroem lavouras e ameaçam a biodiversidade.</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://infoamazonia.org/wp-content/uploads/2026/12/reportagem_wide__6.webp" style="width: 100%;" /><div>Estado bateu recorde histórico de focos de calor e teve situação de emergência reconhecida nos 16 municípios; no Bailique, moradores relatam dificuldades de acesso à água e à assistência, enquanto incêndios destroem lavouras e ameaçam a biodiversidade.</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[InfoAmazonia]]></dc:creator>
-    <pubDate>Tue, 22 Dec 2026 16:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://infoamazonia.org/wp-content/uploads/2026/12/reportagem_wide__6.webp" />
   </item>
 </channel>
 </rss>

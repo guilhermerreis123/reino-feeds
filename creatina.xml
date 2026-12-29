@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/creatina.xml</link>
   <description><![CDATA[As notícias mais importantes de "creatina" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 29 Dec 2026 10:40:58 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 11:41:19 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Creatina: teste avalia a pureza de 88 produtos; veja os aprovados]]></title>
+    <link>https://www.terra.com.br/vida-e-estilo/move-clube/alimentacao-com-saude/creatina-teste-avalia-a-pureza-de-88-produtos-veja-os-aprovados,3a59d960b6170156111de7e06c1884ddnyvvocuk.html</link>
+    <guid isPermaLink="true">https://www.terra.com.br/vida-e-estilo/move-clube/alimentacao-com-saude/creatina-teste-avalia-a-pureza-de-88-produtos-veja-os-aprovados,3a59d960b6170156111de7e06c1884ddnyvvocuk.html</guid>
+    <description><![CDATA[<div><img src="https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2024/08/23/design-sem-nome-tolq7xpav1pi.jpg" style="width: 100%;" /><div>Análise foi conduzida pela Associação Brasileira das Empresas de Produtos Nutricionais (Abenutri)</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2024/08/23/design-sem-nome-tolq7xpav1pi.jpg" style="width: 100%;" /><div>Análise foi conduzida pela Associação Brasileira das Empresas de Produtos Nutricionais (Abenutri)</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Terra]]></dc:creator>
+    <pubDate>Tue, 29 Dec 2026 11:40:09 +0000</pubDate>
+    <media:content medium="image" url="https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2024/08/23/design-sem-nome-tolq7xpav1pi.jpg" />
+  </item>
   <item>
     <title><![CDATA[Estudo contesta uso da creatina para controlar gorduras no sangue]]></title>
     <link>https://www.osul.com.br/estudo-contesta-uso-da-creatina-para-controlar-gorduras-no-sangue/</link>
@@ -65,16 +75,6 @@
     <dc:creator><![CDATA[Saiba Já News]]></dc:creator>
     <pubDate>Tue, 22 Dec 2026 16:40:07 +0000</pubDate>
     <media:content medium="image" url="https://saibajanews.com.br/wp-content/uploads/Gemini_Generated_Image-1.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[Creatina faz o cabelo cair? Médica desmistifica os efeitos do uso]]></title>
-    <link>https://saude.ig.com.br/colunas/vida-em-dia/2026-12-21/creatina-faz-o-cabelo-cair--medica-desmistifica-os-efeitos-do-uso.html</link>
-    <guid isPermaLink="true">https://saude.ig.com.br/colunas/vida-em-dia/2026-12-21/creatina-faz-o-cabelo-cair--medica-desmistifica-os-efeitos-do-uso.html</guid>
-    <description><![CDATA[<div><img src="https://i0.statig.com.br/bancodeimagens/7z/bq/ej/7zbqejow0rrey8b8geukl09l7.jpg" style="width: 100%;" /><div>Dra. Isabel Martinez, especialista esclarece a relação entre o consumo de creatina e a queda capilar com base nas evidências científicas.</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://i0.statig.com.br/bancodeimagens/7z/bq/ej/7zbqejow0rrey8b8geukl09l7.jpg" style="width: 100%;" /><div>Dra. Isabel Martinez, especialista esclarece a relação entre o consumo de creatina e a queda capilar com base nas evidências científicas.</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[iG Saúde]]></dc:creator>
-    <pubDate>Tue, 22 Dec 2026 11:40:05 +0000</pubDate>
-    <media:content medium="image" url="https://i0.statig.com.br/bancodeimagens/7z/bq/ej/7zbqejow0rrey8b8geukl09l7.jpg" />
   </item>
 </channel>
 </rss>

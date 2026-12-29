@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/exame-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:exame.com imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Tue, 29 Dec 2026 10:40:58 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 11:41:19 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Quais são os maiores shopping centers do Brasil? Veja ranking]]></title>
     <link>https://exame.com/negocios/quais-sao-os-10-maiores-shopping-centers-do-brasil-veja-ranking-2/</link>
@@ -25,16 +25,6 @@
     <dc:creator><![CDATA[Exame]]></dc:creator>
     <pubDate>Fri, 25 Dec 2026 11:40:04 +0000</pubDate>
     <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[FGTS reduz juros do Minha Casa, Minha Vida para classe média]]></title>
-    <link>https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/</link>
-    <guid isPermaLink="true">https://exame.com/economia/fgts-reduz-juros-do-minha-casa-minha-vida-para-classe-media/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2024/07/mcmgo_abr_18071919261df.jpg" style="width: 100%;" /><div>Decisão também prevê o aumento dos limites de financiamento dos imóveis para as Faixas 1 e 2, com reajuste médio de 7%</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2024/07/mcmgo_abr_18071919261df.jpg" style="width: 100%;" /><div>Decisão também prevê o aumento dos limites de financiamento dos imóveis para as Faixas 1 e 2, com reajuste médio de 7%</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Tue, 22 Dec 2026 11:40:05 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2024/07/mcmgo_abr_18071919261df.jpg" />
   </item>
 </channel>
 </rss>

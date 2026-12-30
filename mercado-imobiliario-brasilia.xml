@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario-brasilia.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário brasília" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 30 Dec 2026 11:40:59 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 12:41:17 +0000</lastBuildDate>
   <item>
     <title><![CDATA[LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda]]></title>
     <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda</link>
@@ -75,16 +75,6 @@
     <dc:creator><![CDATA[Jornal de Brasília]]></dc:creator>
     <pubDate>Thu, 24 Dec 2026 11:40:07 +0000</pubDate>
     <media:content medium="image" url="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22181210/WhatsApp-Image-2026-12-22-at-18.09.55.jpeg" />
-  </item>
-  <item>
-    <title><![CDATA[3 em cada 10 pessoas consideram mudar de casa pelo clima no Brasil, diz pesquisa]]></title>
-    <link>https://exame.com/esg/3-em-cada-10-pessoas-consideram-mudar-de-casa-pelo-clima-no-brasil-diz-pesquisa/</link>
-    <guid isPermaLink="true">https://exame.com/esg/3-em-cada-10-pessoas-consideram-mudar-de-casa-pelo-clima-no-brasil-diz-pesquisa/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" style="width: 100%;" /><div>Brasília lidera a intenção de mudança por causa do clima entre as oito capitais pesquisadas pela Loft</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" style="width: 100%;" /><div>Brasília lidera a intenção de mudança por causa do clima entre as oito capitais pesquisadas pela Loft</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Wed, 23 Dec 2026 11:40:06 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" />
   </item>
 </channel>
 </rss>

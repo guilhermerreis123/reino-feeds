@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Wed, 30 Dec 2026 15:40:58 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 16:40:43 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Cemaden aponta risco muito alto de inundações no Rio Grande do Sul e alerta para deslizamentos no Sul e em SP]]></title>
+    <link>https://acritica.net/noticias/cemaden-aponta-risco-muito-alto-de-inundacoes-no-rs-e-de-deslizamentos-em-outros-tres-estados/</link>
+    <guid isPermaLink="true">https://acritica.net/noticias/cemaden-aponta-risco-muito-alto-de-inundacoes-no-rs-e-de-deslizamentos-em-outros-tres-estados/</guid>
+    <description><![CDATA[<div><img src="https://uploads.acritica.net/2026/12/20261228_hidro.png" style="width: 100%;" /><div>Boletim do Cemaden indica risco muito alto de inundações em regiões do Rio Grande do Sul nesta segunda-feira (28) e possibilidade de deslizamentos em Santa Catarina, Paraná e São Paulo.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://uploads.acritica.net/2026/12/20261228_hidro.png" style="width: 100%;" /><div>Boletim do Cemaden indica risco muito alto de inundações em regiões do Rio Grande do Sul nesta segunda-feira (28) e possibilidade de deslizamentos em Santa Catarina, Paraná e São Paulo.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[A Crítica de Campo Grande]]></dc:creator>
+    <pubDate>Wed, 30 Dec 2026 16:40:05 +0000</pubDate>
+    <media:content medium="image" url="https://uploads.acritica.net/2026/12/20261228_hidro.png" />
+  </item>
   <item>
     <title><![CDATA[DEFESA CIVIL. Mais de 20% das cidades do Brasil têm só um agente para enfrentar desastres climáticos]]></title>
     <link>https://claudemirpereira.com.br/2026/12/30/defesa-civil-mais-de-20-das-cidades-do-brasil-tem-so-um-agente-para-enfrentar-desastres-climaticos/</link>

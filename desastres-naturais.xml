@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/desastres-naturais.xml</link>
   <description><![CDATA[As notícias mais importantes de "desastres naturais" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 31 Dec 2026 10:40:56 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 11:40:36 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Cidades do Rio Grande do Sul têm alerta alto de risco de inundação]]></title>
+    <link>https://sbtnews.sbt.com.br/noticia/brasil/cidades-do-rio-grande-do-sul-tem-alerta-alto-de-risco-de-inundacao-veja-lista</link>
+    <guid isPermaLink="true">https://sbtnews.sbt.com.br/noticia/brasil/cidades-do-rio-grande-do-sul-tem-alerta-alto-de-risco-de-inundacao-veja-lista</guid>
+    <description><![CDATA[<div><img src="https://sbtnews.sbt.com.br/imagens/Defesa_Civil_do_RS_emite_alerta_de_inundacao_severa_para_regiao_do_Rio_Cai_67d6fffba5.jpg" style="width: 100%;" /><div>Alegrete, Dom Pedrito, Jaguarão e Rosário do Sul estão em nível alto; Quaraí tem alerta de nível muito alto, segundo o painel do Cemaden</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://sbtnews.sbt.com.br/imagens/Defesa_Civil_do_RS_emite_alerta_de_inundacao_severa_para_regiao_do_Rio_Cai_67d6fffba5.jpg" style="width: 100%;" /><div>Alegrete, Dom Pedrito, Jaguarão e Rosário do Sul estão em nível alto; Quaraí tem alerta de nível muito alto, segundo o painel do Cemaden</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[SBT News]]></dc:creator>
+    <pubDate>Thu, 31 Dec 2026 11:40:10 +0000</pubDate>
+    <media:content medium="image" url="https://sbtnews.sbt.com.br/imagens/Defesa_Civil_do_RS_emite_alerta_de_inundacao_severa_para_regiao_do_Rio_Cai_67d6fffba5.jpg" />
+  </item>
   <item>
     <title><![CDATA[Cemaden aponta risco muito alto de inundações no Rio Grande do Sul e alerta para deslizamentos no Sul e em SP]]></title>
     <link>https://acritica.net/noticias/cemaden-aponta-risco-muito-alto-de-inundacoes-no-rs-e-de-deslizamentos-em-outros-tres-estados/</link>

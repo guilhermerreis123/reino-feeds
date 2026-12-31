@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario-brasilia.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário brasília" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 31 Dec 2026 10:40:56 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 11:40:36 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[FII GARE11 turbina carteira de escritórios em Brasília com compra de R$ 307 milhões]]></title>
+    <link>https://www.infomoney.com.br/onde-investir/gare11-compra-edificios-brasilia-307-milhoes/</link>
+    <guid isPermaLink="true">https://www.infomoney.com.br/onde-investir/gare11-compra-edificios-brasilia-307-milhoes/</guid>
+    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg" style="width: 100%;" /><div>GARE11 conclui compra de três edifícios em Brasília por R$ 307 milhões. Imóveis estão locados e têm rentabilidade estimada de até 11,5% ao ano</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg" style="width: 100%;" /><div>GARE11 conclui compra de três edifícios em Brasília por R$ 307 milhões. Imóveis estão locados e têm rentabilidade estimada de até 11,5% ao ano</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
+    <pubDate>Thu, 31 Dec 2026 11:40:10 +0000</pubDate>
+    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-29T153506Z_1_LYNXMPEMAS0CT_RTROPTP_4_BRAZIL-ECONOMY-MINUTES.jpg" />
+  </item>
   <item>
     <title><![CDATA[LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda]]></title>
     <link>https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda</link>
@@ -65,16 +75,6 @@
     <dc:creator><![CDATA[InfoMoney]]></dc:creator>
     <pubDate>Fri, 25 Dec 2026 11:40:04 +0000</pubDate>
     <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2019/10/33481_2_L.jpg?fit=644%2C434&amp;quality=70&amp;strip=all" />
-  </item>
-  <item>
-    <title><![CDATA[Agência de regularização fundiária pode reduzir entraves para imóveis no DF, diz ACDF]]></title>
-    <link>https://jornaldebrasilia.com.br/brasilia/agencia-de-regularizacao-fundiaria-pode-reduzir-entraves-para-imoveis-no-df-diz-acdf/</link>
-    <guid isPermaLink="true">https://jornaldebrasilia.com.br/brasilia/agencia-de-regularizacao-fundiaria-pode-reduzir-entraves-para-imoveis-no-df-diz-acdf/</guid>
-    <description><![CDATA[<div><img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22181210/WhatsApp-Image-2026-12-22-at-18.09.55.jpeg" style="width: 100%;" /><div>Entidade empresarial avalia que proposta pode reduzir burocracia, acelerar processos e ampliar a segurança jurídica no setor imobiliário</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22181210/WhatsApp-Image-2026-12-22-at-18.09.55.jpeg" style="width: 100%;" /><div>Entidade empresarial avalia que proposta pode reduzir burocracia, acelerar processos e ampliar a segurança jurídica no setor imobiliário</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Jornal de Brasília]]></dc:creator>
-    <pubDate>Thu, 24 Dec 2026 11:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22181210/WhatsApp-Image-2026-12-22-at-18.09.55.jpeg" />
   </item>
 </channel>
 </rss>

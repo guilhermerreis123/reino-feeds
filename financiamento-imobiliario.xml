@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/financiamento-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "financiamento imobiliário" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Thu, 31 Dec 2026 10:40:56 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 11:40:36 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Governo reduz juros do Minha Casa, Minha Vida para beneficiários]]></title>
+    <link>https://www.poder360.com.br/poder-economia/governo-reduz-juros-do-minha-casa-minha-vida-para-beneficiarios/</link>
+    <guid isPermaLink="true">https://www.poder360.com.br/poder-economia/governo-reduz-juros-do-minha-casa-minha-vida-para-beneficiarios/</guid>
+    <description><![CDATA[<div><img src="https://static.poder360.com.br/uploads/2025/12/casas-Minha-Casa-Minha-Vida-entregues-scaled.jpg" style="width: 100%;" /><div>Medida beneficia famílias com renda mensal de R$ 5.000,01 a R$ 7.600; taxas caem 0,66 ponto percentual ao ano. Leia no Poder360.</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://static.poder360.com.br/uploads/2025/12/casas-Minha-Casa-Minha-Vida-entregues-scaled.jpg" style="width: 100%;" /><div>Medida beneficia famílias com renda mensal de R$ 5.000,01 a R$ 7.600; taxas caem 0,66 ponto percentual ao ano. Leia no Poder360.</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Poder360]]></dc:creator>
+    <pubDate>Thu, 31 Dec 2026 11:40:10 +0000</pubDate>
+    <media:content medium="image" url="https://static.poder360.com.br/uploads/2025/12/casas-Minha-Casa-Minha-Vida-entregues-scaled.jpg" />
+  </item>
   <item>
     <title><![CDATA[Minha Casa, Minha Vida terá juros menores e novo teto para imóveis em 2027]]></title>
     <link>https://www.folhape.com.br/economia/minha-casa-minha-vida-tera-juros-menores-e-novo-teto-para-imoveis-em/532102/</link>
@@ -85,16 +95,6 @@
     <dc:creator><![CDATA[Let's Money]]></dc:creator>
     <pubDate>Thu, 24 Dec 2026 16:40:05 +0000</pubDate>
     <media:content medium="image" url="https://www.letsmoney.com.br/_next/image?url=https%3A%2F%2Fuploads.letsmoney.com.br%2F2026%2F12%2Fabecip-credito-imobiliario-poupanca-novembro-2026-foto.jpg&amp;w=1200&amp;q=75" />
-  </item>
-  <item>
-    <title><![CDATA[Financiamento imobiliário com recursos da poupança cresce 27% em novembro, diz Abecip]]></title>
-    <link>https://valor.globo.com/financas/noticia/2026/12/23/financiamento-imobilirio-com-recursos-da-poupana-cresce-27-pontos-percentuais-em-novembro-diz-abecip.ghtml</link>
-    <guid isPermaLink="true">https://valor.globo.com/financas/noticia/2026/12/23/financiamento-imobilirio-com-recursos-da-poupana-cresce-27-pontos-percentuais-em-novembro-diz-abecip.ghtml</guid>
-    <description><![CDATA[<div><img src="https://s2-valor.glbimg.com/zrtJ-XZlpYS2meaYAs4loDmpC8A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/D/U/uXFyJWR5m2Caz5gb68cQ/maria-ziegler-jjnzg7vbfms-unsplash.jpg" style="width: 100%;" /><div>Foi o segundo maior volume financiado para um mês de novembro nos últimos 25 anos</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://s2-valor.glbimg.com/zrtJ-XZlpYS2meaYAs4loDmpC8A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/D/U/uXFyJWR5m2Caz5gb68cQ/maria-ziegler-jjnzg7vbfms-unsplash.jpg" style="width: 100%;" /><div>Foi o segundo maior volume financiado para um mês de novembro nos últimos 25 anos</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Valor Econômico]]></dc:creator>
-    <pubDate>Thu, 24 Dec 2026 11:40:07 +0000</pubDate>
-    <media:content medium="image" url="https://s2-valor.glbimg.com/zrtJ-XZlpYS2meaYAs4loDmpC8A=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/D/U/uXFyJWR5m2Caz5gb68cQ/maria-ziegler-jjnzg7vbfms-unsplash.jpg" />
   </item>
 </channel>
 </rss>

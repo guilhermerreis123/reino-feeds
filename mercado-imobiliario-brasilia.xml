@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/mercado-imobiliario-brasilia.xml</link>
   <description><![CDATA[As notícias mais importantes de "mercado imobiliário brasília" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 01 Jan 2027 10:40:26 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 11:40:55 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Mercado imobiliário residencial desacelera em novembro. Preços sobem 11,12% em 12 meses]]></title>
+    <link>https://br.advfn.com/jornal/2026/12/mercado-imobiliario-residencial-desacelera-em-novembro-precos-sobem-11-12-em-12-meses</link>
+    <guid isPermaLink="true">https://br.advfn.com/jornal/2026/12/mercado-imobiliario-residencial-desacelera-em-novembro-precos-sobem-11-12-em-12-meses</guid>
+    <description><![CDATA[<div><img src="https://br.advfn.com/jornal/files/2026/09/imovel-generico-2026-640x336.jpg" style="width: 100%;" /><div>O mercado imobiliário residencial brasileiro manteve sua trajetória de valorização em novembro, mas apresentou sinais de desaceleração pelo oitavo...</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://br.advfn.com/jornal/files/2026/09/imovel-generico-2026-640x336.jpg" style="width: 100%;" /><div>O mercado imobiliário residencial brasileiro manteve sua trajetória de valorização em novembro, mas apresentou sinais de desaceleração pelo oitavo...</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[ADVFN]]></dc:creator>
+    <pubDate>Fri, 01 Jan 2027 11:40:06 +0000</pubDate>
+    <media:content medium="image" url="https://br.advfn.com/jornal/files/2026/09/imovel-generico-2026-640x336.jpg" />
+  </item>
   <item>
     <title><![CDATA[FII GARE11 turbina carteira de escritórios em Brasília com compra de R$ 307 milhões]]></title>
     <link>https://www.infomoney.com.br/onde-investir/gare11-compra-edificios-brasilia-307-milhoes/</link>
@@ -65,16 +75,6 @@
     <dc:creator><![CDATA[InfoMoney]]></dc:creator>
     <pubDate>Sat, 26 Dec 2026 11:40:10 +0000</pubDate>
     <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2025/12/cropped-19907.jpg?fit=640%2C853&amp;quality=70&amp;strip=all" />
-  </item>
-  <item>
-    <title><![CDATA[FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta]]></title>
-    <link>https://www.infomoney.com.br/onde-investir/fiis-batem-recorde-de-compras-em-mercado-imobiliario-aquecido-diz-cbre/</link>
-    <guid isPermaLink="true">https://www.infomoney.com.br/onde-investir/fiis-batem-recorde-de-compras-em-mercado-imobiliario-aquecido-diz-cbre/</guid>
-    <description><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2019/10/33481_2_L.jpg?fit=644%2C434&amp;quality=70&amp;strip=all" style="width: 100%;" /><div>Vacância de galpões caiu de 22,2% em 2016 para 4,8%, segundo a CBRE; escritórios de alto padrão em SP se recuperam, e energia limita data centers</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://www.infomoney.com.br/wp-content/uploads/2019/10/33481_2_L.jpg?fit=644%2C434&amp;quality=70&amp;strip=all" style="width: 100%;" /><div>Vacância de galpões caiu de 22,2% em 2016 para 4,8%, segundo a CBRE; escritórios de alto padrão em SP se recuperam, e energia limita data centers</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[InfoMoney]]></dc:creator>
-    <pubDate>Fri, 25 Dec 2026 11:40:04 +0000</pubDate>
-    <media:content medium="image" url="https://www.infomoney.com.br/wp-content/uploads/2019/10/33481_2_L.jpg?fit=644%2C434&amp;quality=70&amp;strip=all" />
   </item>
 </channel>
 </rss>

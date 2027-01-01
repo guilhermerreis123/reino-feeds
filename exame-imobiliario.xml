@@ -5,7 +5,7 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/exame-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:exame.com imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Fri, 01 Jan 2027 10:40:26 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 11:40:56 +0000</lastBuildDate>
   <item>
     <title><![CDATA[Quais são os maiores shopping centers do Brasil? Veja ranking]]></title>
     <link>https://exame.com/negocios/quais-sao-os-10-maiores-shopping-centers-do-brasil-veja-ranking-2/</link>
@@ -15,16 +15,6 @@
     <dc:creator><![CDATA[Exame]]></dc:creator>
     <pubDate>Sun, 27 Dec 2026 11:40:06 +0000</pubDate>
     <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2024/10/shopping-aricanduva.jpg" />
-  </item>
-  <item>
-    <title><![CDATA[3 em cada 10 pessoas consideram mudar de casa pelo clima no Brasil, diz pesquisa]]></title>
-    <link>https://exame.com/esg/3-em-cada-10-pessoas-consideram-mudar-de-casa-pelo-clima-no-brasil-diz-pesquisa/</link>
-    <guid isPermaLink="true">https://exame.com/esg/3-em-cada-10-pessoas-consideram-mudar-de-casa-pelo-clima-no-brasil-diz-pesquisa/</guid>
-    <description><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" style="width: 100%;" /><div>Brasília lidera a intenção de mudança por causa do clima entre as oito capitais pesquisadas pela Loft</div></div>]]></description>
-    <content:encoded><![CDATA[<div><img src="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" style="width: 100%;" /><div>Brasília lidera a intenção de mudança por causa do clima entre as oito capitais pesquisadas pela Loft</div></div>]]></content:encoded>
-    <dc:creator><![CDATA[Exame]]></dc:creator>
-    <pubDate>Fri, 25 Dec 2026 11:40:04 +0000</pubDate>
-    <media:content medium="image" url="https://classic.exame.com/wp-content/uploads/2026/12/AFP__20261203__D99L29E__v1__HighRes__FilesWorldClimateElNinoBestOf.jpg" />
   </item>
 </channel>
 </rss>

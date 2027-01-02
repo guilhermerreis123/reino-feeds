@@ -5,7 +5,17 @@
   <link>https://raw.githubusercontent.com/guilhermerreis123/reino-feeds/main/estadao-imobiliario.xml</link>
   <description><![CDATA[As notícias mais importantes de "site:estadao.com.br imobiliário OR imóveis" (Google Notícias, filtradas pelo Claude, links diretos) — Reino]]></description>
   <language>pt-BR</language>
-  <lastBuildDate>Sat, 02 Jan 2027 10:41:07 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 11:41:01 +0000</lastBuildDate>
+  <item>
+    <title><![CDATA[Preço dos imóveis perde para a inflação em SP em 2026, enquanto estoque cresce 36%]]></title>
+    <link>https://www.estadao.com.br/economia/negocios/preco-imoveis-inflacao-sp-estoque-cresce/</link>
+    <guid isPermaLink="true">https://www.estadao.com.br/economia/negocios/preco-imoveis-inflacao-sp-estoque-cresce/</guid>
+    <description><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/ZHHARXY2JNM6JFVWY5BMEDYXSY.jpg?quality=80&amp;auth=abc5569685ded4c0e32ac1201ec082d8821700c966194a889b813ef38edcd4f9&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Apesar da perda de valor, capital paulista tem um dos metros quadrados mais caros entre as cidades monitoradas pelo FipeZAP</div></div>]]></description>
+    <content:encoded><![CDATA[<div><img src="https://www.estadao.com.br/resizer/v2/ZHHARXY2JNM6JFVWY5BMEDYXSY.jpg?quality=80&amp;auth=abc5569685ded4c0e32ac1201ec082d8821700c966194a889b813ef38edcd4f9&amp;width=1200&amp;height=630&amp;smart=true" style="width: 100%;" /><div>Apesar da perda de valor, capital paulista tem um dos metros quadrados mais caros entre as cidades monitoradas pelo FipeZAP</div></div>]]></content:encoded>
+    <dc:creator><![CDATA[Estadão]]></dc:creator>
+    <pubDate>Sat, 02 Jan 2027 11:40:07 +0000</pubDate>
+    <media:content medium="image" url="https://www.estadao.com.br/resizer/v2/ZHHARXY2JNM6JFVWY5BMEDYXSY.jpg?quality=80&amp;auth=abc5569685ded4c0e32ac1201ec082d8821700c966194a889b813ef38edcd4f9&amp;width=1200&amp;height=630&amp;smart=true" />
+  </item>
   <item>
     <title><![CDATA[LCI e LCA terão Imposto de Renda em 2027: como ficam os investimentos em renda fixa?]]></title>
     <link>https://www.estadao.com.br/einvestidor/onde-investir/lci-e-lca-terao-imposto-de-renda-em-2027-como-ficam-os-investimentos-em-renda-fixa/</link>
